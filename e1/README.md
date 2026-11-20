@@ -42,13 +42,15 @@ Once, on a login node:
 git clone git@github.com:Eoely/preproject_experiments.git ~/preproject_experiments && cd ~/preproject_experiments
 module load Python/3.13.5-GCCcore-14.3.0
 python -m venv .venv && source .venv/bin/activate
+pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
 pip install -r requirements.txt
 python -c "from nilearn import datasets; datasets.fetch_surf_fsaverage('fsaverage3')"  # compute nodes may be offline
 mkdir -p e1/logs
 ```
 
-`grid.sbatch` asks for A100, H100 or H200 GPUs: the default torch build (CUDA 13) has no kernels for IDUN's
-V100s and P100s. It stops before doing any work if torch can't run on the GPU it got.
+The default torch build (CUDA 13) has no kernels for IDUN's V100s, which usually have the shortest queue, so
+torch comes from the CUDA 12.6 builds, whose newest version is 2.14.1 (the Mac has 2.15.0). `grid.sbatch` asks for
+a V100, A100, H100 or H200, and stops before doing any work if torch can't run on the GPU it got.
 
 Runs, from `e1/` and in this order (YAML needs `1.0e-5`; it reads `1e-5` as a string):
 

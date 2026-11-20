@@ -10,8 +10,9 @@
 #SBATCH --account=share-ie-idi
 #SBATCH --partition=GPUQ
 #SBATCH --gres=gpu:1
-# torch's default build (CUDA 13) has no kernels for V100s and P100s; fsaverage5 needs about 6 GB, so any of these fits
-#SBATCH --constraint="a100|h100|h200"
+# P100s are left out because they are much slower; fsaverage5 needs about 6 GB, so any of these fits. V100s need
+# the CUDA 12 torch from the README: the default CUDA 13 build has no kernels for them.
+#SBATCH --constraint="v100|a100|h100|h200"
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
 #SBATCH --time=08:00:00

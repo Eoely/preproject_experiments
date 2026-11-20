@@ -22,7 +22,7 @@ RUN=$1
 shift
 
 module purge
-module load Python/3.12.3-GCCcore-13.3.0
+module load Python/3.13.5-GCCcore-14.3.0
 source ../.venv/bin/activate  # the venv is shared by every experiment folder
 
 echo "job $SLURM_JOB_ID on $(hostname), run $RUN, papermill arguments: $*"

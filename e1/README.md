@@ -40,7 +40,7 @@ Once, on a login node:
 
 ```bash
 git clone git@github.com:Eoely/preproject_experiments.git ~/preproject_experiments && cd ~/preproject_experiments
-module load Python/3.12.3-GCCcore-13.3.0
+module load Python/3.13.5-GCCcore-14.3.0
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python -c "from nilearn import datasets; datasets.fetch_surf_fsaverage('fsaverage3')"  # compute nodes may be offline

@@ -4,9 +4,9 @@ import numpy as np
 from nilearn import datasets, surface
 
 
-def load_fsaverage(mesh):
-    """Left pial surface of fsaverage3, 4, 5 or 6, as (coordinates in mm, triangles)."""
-    return surface.load_surf_mesh(datasets.fetch_surf_fsaverage(mesh)["pial_left"])
+def load_fsaverage(mesh, which="pial"):
+    """Left pial or white surface of fsaverage3, 4, 5 or 6, as (coordinates in mm, triangles)."""
+    return surface.load_surf_mesh(datasets.fetch_surf_fsaverage(mesh)[f"{which}_left"])
 
 
 def geodesic_distances(coordinates, triangles):

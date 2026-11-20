@@ -13,7 +13,8 @@
 # P100s are left out because they are much slower; fsaverage5 needs about 6 GB, so any of these fits. V100s need
 # the CUDA 12 torch from the README: the default CUDA 13 build has no kernels for them.
 #SBATCH --constraint="v100|a100|h100|h200"
-#SBATCH --cpus-per-task=8
+# Two cores are enough (the fits run on the GPU, the geodesics on one core) and fit into the gaps on busy GPU nodes
+#SBATCH --cpus-per-task=2
 #SBATCH --mem=32G
 #SBATCH --time=08:00:00
 #SBATCH --output=logs/%x-%j.out

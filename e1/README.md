@@ -47,8 +47,8 @@ python -c "from nilearn import datasets; datasets.fetch_surf_fsaverage('fsaverag
 mkdir -p e1/logs
 ```
 
-`grid.sbatch` stops if torch can't use the GPU. If that happens, reinstall torch for the driver that
-`nvidia-smi` shows in the log, e.g. `pip install torch --index-url https://download.pytorch.org/whl/cu124`.
+`grid.sbatch` asks for A100, H100 or H200 GPUs: the default torch build (CUDA 13) has no kernels for IDUN's
+V100s and P100s. It stops before doing any work if torch can't run on the GPU it got.
 
 Runs, from `e1/` and in this order (YAML needs `1.0e-5`; it reads `1e-5` as a string):
 

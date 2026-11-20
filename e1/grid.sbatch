@@ -10,8 +10,8 @@
 #SBATCH --account=share-ie-idi
 #SBATCH --partition=GPUQ
 #SBATCH --gres=gpu:1
-# P100s are left out because they are much slower; fsaverage5 needs about 6 GB, so any of these fits.
-#SBATCH --constraint="v100|a100|h100|h200"
+# torch's default build (CUDA 13) has no kernels for V100s and P100s; fsaverage5 needs about 6 GB, so any of these fits
+#SBATCH --constraint="a100|h100|h200"
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
 #SBATCH --time=08:00:00
@@ -30,8 +30,9 @@ echo "code $(git rev-parse --short HEAD), uncommitted changes:"
 git status --short
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
 pip freeze
-# Without this, a torch build that can't use the GPU would quietly fit on the CPU for days
-python -c "import torch; assert torch.cuda.is_available(), 'torch cannot use the GPU'"
+# Fails here, before the geodesics, if torch can't see the GPU (it would quietly fit on the CPU for days)
+# or has no kernels for it
+python -c "import torch; assert torch.cuda.is_available(), 'torch cannot see the GPU'; torch.ones(1, device='cuda').sum().item()"
 
 mkdir -p runs
 papermill eps_rho_grid.ipynb "runs/$RUN.ipynb" "$@"

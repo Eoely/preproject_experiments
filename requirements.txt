@@ -1,0 +1,6 @@
+fugw==0.1.1
+nilearn>=0.14
+matplotlib
+pandas
+rich
+jupyterlab

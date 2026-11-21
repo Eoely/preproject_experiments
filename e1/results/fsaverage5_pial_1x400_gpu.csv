@@ -1,0 +1,2 @@
+rho,eps,displacement (mm),spread (mm),transported mass (%),mass > 10 mm (%),argmax on true vertex (%),last-step change (%),seconds,GPU memory (GiB)
+1.0,0.0001,13.6694917678833,18.974641799926758,99.50926208496094,51.44192886352539,61.1892208553017,16.505503433428807,11.247249639127403,5.870077133178711

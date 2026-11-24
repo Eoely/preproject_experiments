@@ -1,0 +1,15 @@
+--sigma_in=10,5,3,1
+--lambda=0.1,0.1,0.1,0.01
+--it=10,10,20,20
+--opt=DISCRETE,DISCRETE,DISCRETE,DISCRETE
+--CPgrid=2,3,4,4
+--SGgrid=4,5,6,6
+--IN
+--excl
+--regoption=3
+--regexp=2
+--dopt=HOCR
+--triclique
+--k_exponent=2
+--bulkmod=1
+--shearmod=0.2

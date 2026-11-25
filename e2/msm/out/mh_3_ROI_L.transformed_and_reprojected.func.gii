@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE GIFTI SYSTEM "http://gifti.projects.nitrc.org/gifti.dtd">
+<GIFTI Version="1.0"  NumberOfDataArrays="3">
+   <MetaData>
+      <MD>
+         <Name><![CDATA[AnatomicalStructurePrimary]]></Name>
+         <Value><![CDATA[CortexLeft]]></Value>
+      </MD>
+      <MD>
+         <Name><![CDATA[gifticlib-version]]></Name>
+         <Value><![CDATA[gifti library version 1.09, 28 June, 2010]]></Value>
+      </MD>
+   </MetaData>
+   <LabelTable/>
+   <DataArray Intent="NIFTI_INTENT_NONE"
+              DataType="NIFTI_TYPE_FLOAT32"
+              ArrayIndexingOrder="RowMajorOrder"
+              Dimensionality="1"
+              Dim0="20252"
+              Encoding="GZipBase64Binary"
+              Endian="LittleEndian"
+              ExternalFileName=""
+              ExternalFileOffset="">
+      <MetaData/>
+      <Data>eJzt2n9M1HUcx/ETLLKJVzl/lD9Ymhc3IT0QpeA+b0qRNpyh6NipCJuB/BgeYjBjsTFco9I/zNUkN93lcLNRDZcuW2ZObO5szMxU/JWrmSXm3LLAkRuVG8j5xePue3Dfb+752D7jL97v130+n/vefT47iyV0JS8vVVn1LrFYajXD1WmVQWiB/5GjR3Y6I7+19bsfxnp+U0bnu9fwG/mqKKlKk7X1ym1TZY3IOeVcsarAJ+NbGXmSsPdQitHZenxQtC/1+slszVxGRm4xzVyui1ioyddsn2mK51SiO9Mn16NxTlPkOvLVfJ9c413Tpb72fUPX9O9laZp13H6gzrBMalKyT5ayrRmGrV18xGXnjK4Xe7N0PFdsWJa1M57vzbH8YqnkXpvtDHuIYQ55xLq+z/qEV1RxhzNvR9Kd3iWTpoW9/8qPLZK5K0EST08xzXMYAACz6YgdpS7McfR7hr13xPx+nc/UIHy0ZJGKX5Iz4Ly6Dj4jl+c0Gza3v+RkBrT+t9etMOS7dcu2amfi4YyAMnZ55smEQ0+EfS4Lp81TURtm+812PL1CTqZvC/+Z4F8Pb1zgN1vrXCWnqwsM2oP3z5U7oUx2xboMmbP+8hzzlsnxRV4Dn4PaTA1Nr5kiT2nTYhm+ebrhWTZWKYPvkmrls/Z8ef1Eg0H71mJJu7raFPdpAAAAD6qvd8RzN4IHQu3PTYadW/y5VLFKPBenSOHhJ012trl7Bv7x6d1q9OQMEzwLfO8Ios+NkO+s7xl+Nu87fvIki7ftjAGZ+r9r2t2YJws+WRjGPPe/9yq3pUi516tsT1Wr/Z5nhzCT//vUzXWv3PnrqJooaW0xQ5Bj4DvdnuF+deQgv+8D7/3N2ZfkXFPpIL3+wPv+N+Km5ob8ukduCeyOv++ov7lYvkhp1PVZkJ0/M+h+P7xbLDV/OYKe4+juoyq1a35Qveyrx+qa088nNqgDqXVqVlKhbLhROWCfyhfG6V679j2Pq53HYmRN9nq/PWJHdevel6e+rHSuvTlefZplk85byzS1z5e5Jc6dF/K+3/pYrGr7c6mm/jDr2yHXdm9K1tTdVG4J6T0z6027puaJ1kbdWa/Yx2jqFUW/o6te7rgoOe+5+1uzur36f7/7/Rt/qJ46Dc0tuuo4VHtvjUuj9wRdw96WpRJqCsT64Rpda3YrySZT95UE9b/7t9ekVnRPll8Ppged17oyOuBeLZ0PmeC7IAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIbaP3aerSs=</Data>
+   </DataArray>
+   <DataArray Intent="NIFTI_INTENT_NONE"
+              DataType="NIFTI_TYPE_FLOAT32"
+              ArrayIndexingOrder="RowMajorOrder"
+              Dimensionality="1"
+              Dim0="20252"
+              Encoding="GZipBase64Binary"
+              Endian="LittleEndian"
+              ExternalFileName=""
+              ExternalFileOffset="">
+      <MetaData/>
+      <Data>eJzt3F1oVmUAB/Bl4Dt0YJKSjloaUk6biazNwd7zkAwZaIVTmuZFy69y5caakz5JKqJY5Vi7GARRREmBUC6ijQxhpcMQoik0IoZF1ggqqNBitngnRisavl9nBr8fPDfn4jz/83xcnn9BAQAAAAAAAAAAAAAAAAAAAAAAAAAA+fT1gm1RQcHekM744cmqMNW5yY/hz3eldRZmdu8M3S/fEMWds7fvTNrn9vrnBmLN+W5ibzLdjDtHmsOZY8tiyzm9fiStdSxbtyTWu9/U2Rw98XzTRWWb0/hHMs5sKQNP3xa1XVc1aa7dSz+O/X6kHCiuj/rP3hzmtLZMyDO3+LcpyXPBq8c7qj/dsTCcammNvqlZEO67c17s+wYAAAAAAAAAAAAAAAAAwP9LRfV7af+7/c+xvnF9bP/Z1pQOJud3lmecdfHxlvH/uudW/VodR94bfz8UvXP5Axllvbu1MYSRttBzzeFY1nfsxUPR/Y9uz3ht+96oCA018/Ke9aOuR7I6r2vbn8pbxtMrvs36Pq3cf0VeugfePHpTVLR1UdgyezTtTokL4/ZztaFwVmXeuhGKNn6QcbY7Nj8YWucXh32zjiRnf3ZPzvb4YHlJ6P9xT1Z7+sXD28OqoobwfsGMsH/o4HgPwF3tQxlnXHjipSjReyrjtfr76LisPrxSuiWrPT3XkQg9V92bdZbzIztLE1dOeYZpq3uz3JvsnPxqQ7T4xOYpmTvlSM9wBt+fG6WPb4p9zuGxny7ye3NjcPSFaG1XfSg6PVlnTO7s6EtE2/q++49vzK3O2mujwtdvyescKaV1h6N8vn/rswPJNYPL8/JuAAAAAAAAAAAAAAAAAAAAAICUX0qGopl1uybtvWle1hQ2Hi0Mo4/VTnh+ctHK2PtR3rp1+b/ylVc8FMa668P3x/aMd3JVNqxLvl27O5T3Tw99V5/vE1qxqje2nsOUT1aHCV1yZRsaon1dr02a4cOfu5Jx5UupnPbMXx06a9rqLsmum7IvS8LZ9hmXZDYAAAAAAAAAAAAAAAAAAAAAAAAAAADS8yfoIbhx</Data>
+   </DataArray>
+   <DataArray Intent="NIFTI_INTENT_NONE"
+              DataType="NIFTI_TYPE_FLOAT32"
+              ArrayIndexingOrder="RowMajorOrder"
+              Dimensionality="1"
+              Dim0="20252"
+              Encoding="GZipBase64Binary"
+              Endian="LittleEndian"
+              ExternalFileName=""
+              ExternalFileOffset="">
+      <MetaData/>
+      <Data>eJzt3X1MVXUcx/FbNFB8CLUhLjUfbhgPkXLREO/5/eYWEwQfEl1qlgooOBVdCoaY2WRorbScyFDRFEVbBTi1xcRmsySf5iOkU0qnljBpkkmYzTVhyhgP99x7z7n3uN6v7ffHvfec3/fzO/d3HrjsnmsytWWFbPMlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwGEPfxfDNS2rwzahV97PV4+VHsufk8u7jpXn6lJlculMWX81UnZO8Jclv/Z6vJxHfIb0nDdVk/EsOnZI2eQ3TLz7YLIG4wLgThc/i2yxH3tVvtbwXNovb7l0Hy/uOFSJX7tFxE4LlJ4bl8h8xVv+FnNfHFmXJEcUvC8tmdEy4O4yl/2mUbG3l+ztF6/iuKifQXGdlOq4nnYco7UVm58hKnPLRP9tR4V95wrt7Njs7eD5ynF3Rn4odr2QJZYWHRCmzMEuqZ/tMcHqM8VX1u+eocG5Wp0lJ9eJ8Su+FCFVb2h0zdPSvmsJov6HDeLqhVnCr+SaKDnrL30ODNGoXlPNiKDL4tnfi0T5xzEa9t2yLftgqPwuYoquNWg0Go3mzgYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGP+Ce1ojdyYaIDvzjv3/fnDxQfsvN+Qe7IeX1Vl9chPMXTOw5dSlQdh3QydcefwSYbNV5Z/1oVz0T4iIcRwuZ75s4v4omqhoTIlr5tjmDxv7lqr+FcNM0SWr2OD3J5j7fyvFHdnOH/qpo77uG1euXrdT8zGtk/J1Wnbt2/xiWodtnf7YnxnuqxedsVJjcfXuoKXo1xSp7r0Rw3rtG5iQaJGNVq37/oYXfremuGhU2Zt+1x5yEf5o8iZ68CWXimdp0lfNQvuKjd+Hu50P0ppsEgrWOBUH3V9QuToC4scXv967Tk7jqnNmacNtHu9haUWcTbv04Z9p4NnWsPrV7Nau993czkz80R+0hExIPqEYulzQ1wbn6ZiTppMq4LXKH51b8uVs1NlqGdCu8s+FHdmsDhVsVmJ71H+hN4zvHF7jOoUJ+eUdX1Cx2Bkzedp1MlBsrDw4IhHr6beDxf/jqpUYgb7KY+e21MxTqkdvV+5lPa39eHjowO/VbrvPSYuLi0X9fcWydF7omTvvWHS/3iALF81W3oMDZf7U3rIgBRPuTs6UVpGTJdBtyyPa14JvSeOd1+h4r1tXH51Uj9ZGrRJsb18+zJ7rFQ8pq+xPnpcV/BNswwl5t4N+9aZtM5ywCd95POWbFXzr2fNbZE8KtzpfAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMD/VUH8dIfutWjemt7u/fmMoTFrxuleMuNpi4HvsdeY8/zcdFmT7W3QnI0ZJ66Plqdv5xjwHnBNc3NMrY/B5mZTtpyx3gbK1pRro6+XQXI1ZVoSaIT3sSlP6juFbt43G3NkBWa6PUfNrQGy2nTHantZfaSfSDHocRIAABiX+r91A4vNbr4OVZ81M7e/G7Oqz1kx4zU3Xb+pz9htrtUNGdXn63Jlg4vzqc922uzrwnmoPteF7FkyL6STC7abfZ+nHdySpXMm+/LcuRugYx71OY4dDtVxHqnPMbwuTqftoT5DXlF/HTKoq70hPUCH90Fd7Z2RtRqP23bN8JFTNR6v7Zo7tgdrWNN2PfPkKPlS5RkNtq3tWoEmfw3GZruO74vfOzke2zWGVH3kRA3b/U8Nc/T81H6/ntuXyn6vX3bgM7u2+1y/bYFc3Pe2A3nb7vM9syPnwtb7Klzf14F513pfXaddtzNXG8fxnxLt6Kfl+jfDYmXwhByV72PzddeURchNc0NU1m9ab9C5V+3Yjo3rVP81zq51ip5Klh3m71D1v6WI7EkyK0ldpvKAZXxWDAAAAACAAfwHzliyog==</Data>
+   </DataArray>
+</GIFTI>

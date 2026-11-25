@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE GIFTI SYSTEM "http://gifti.projects.nitrc.org/gifti.dtd">
+<GIFTI Version="1.0"  NumberOfDataArrays="1">
+   <MetaData>
+      <MD>
+         <Name><![CDATA[AnatomicalStructurePrimary]]></Name>
+         <Value><![CDATA[CortexLeft]]></Value>
+      </MD>
+      <MD>
+         <Name><![CDATA[gifticlib-version]]></Name>
+         <Value><![CDATA[gifti library version 1.09, 28 June, 2010]]></Value>
+      </MD>
+   </MetaData>
+   <LabelTable/>
+   <DataArray Intent="NIFTI_INTENT_NONE"
+              DataType="NIFTI_TYPE_FLOAT32"
+              ArrayIndexingOrder="RowMajorOrder"
+              Dimensionality="1"
+              Dim0="20252"
+              Encoding="GZipBase64Binary"
+              Endian="LittleEndian"
+              ExternalFileName=""
+              ExternalFileOffset="">
+      <MetaData/>
+      <Data>eJzt3F9ollUcwPElSzRQh0heCJkwJdPdLEeSe87xYlQGa2k4yrSNlA3EC/+0rdJZMrRmwhoprAuDoqCCJYRDcoI2GY0pNQYu/5TtIrxwYxcFSlARe0FYILi9bs874vOBw3P3/L48nBfem3Py8gAAAAAAAAAAAAAAAAAAAAAAAAAAmErvtVXEvLx3JrwaH5wfc93O5Gr8/WqSzV4YGP48pN3au+SNCXe2PVCW6p49Ou94mEhffP65+HH8ItVvubC7btx9T185k2rbvvq54+q62rEnXnvyemptByvOJ19WFt6zq2fHo3HLjL9L0+oaVdnelTQdfDPMGpkXG1a+luk4VVybebYOFse+n5an/lsd69bWzuSRHW2hqfHPZFtNTU5bAAAAAAAAAAAAAAAAAACA7A1/2hB2186Nj3ctnbbnhvcXtWfO/M/57u14/ufO8O76+iTXTWPNLz2RrPks/Oec+vtVG+PifU1h18yWnLaW7x0MbWtfuetZ+kvNy2JX34bYfuj78FLxpkxnwVO3p6w3PtSTnDu0JxzZPDts7x4Y9z0OZT+uiiML1sXWzWvjE0U/hNCxNFZu+CCzX48WJ/e1b8sWFcYT+VVx97G6eKxqeVb3toxdJ2t3xsLmJJ5u7c+6a3XJivvuuPvKTnn+smnTsmLgcmivrs55R0NhS/LNkV/DhzeKctZwx8nKBTmdf+vVgnjx5qZ4eU196rNLymeHmt9GSm/2r0517qhfOlqSoYq6WPJyeWozRzX983D49uv1qc07PLwx7C/Ymcqsx75aco/7kibHtgMvTvmMZz7Jj4NvvT5l73/h7Jbkr+qhUHejPs4ZSib13aNK/ziQ9H7UHJ7tuTCt/m8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/X/8CZrZrOg==</Data>
+   </DataArray>
+</GIFTI>

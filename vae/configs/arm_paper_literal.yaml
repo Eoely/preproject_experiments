@@ -1,0 +1,14 @@
+# Arm "paper_literal": the "paper" arm, except for the two settings that the authors' code does
+# not apply the way the paper describes them (vendor/e3_vae_540c846/PROVENANCE.md). Here they
+# follow the paper's text. The authors' classes are still used unchanged: the learning rate goes
+# in through the optimizer's init_args, and train_encode.py passes the weights to LitNet_w.
+inherits: paper
+model:
+  optimizer:
+    init_args:
+      lr: 1.0e-5   # "a max learning rate of 10^-5": applied as AdamW's constant learning rate.
+                   # (The code's OneCycle scheduler stays unattached, as in the other arms.)
+# "w is the weight taken as the inverse of the frequency of the class": w_c = N / count_c.
+# (The code's GetWeights gives N / count_c^2.) F.cross_entropy with weights normalises by the
+# summed weights, so only the ratios between classes matter.
+class_weights: inverse_frequency

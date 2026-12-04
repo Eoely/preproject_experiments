@@ -1,0 +1,6 @@
+# Arm "repo": the defaults committed in vendor/e3_vae_540c846/config.yaml, unchanged.
+# Nothing is overridden here. train_encode.py only fills in data paths, in_channels (2834)
+# and the seed, and turns off the progress bar (cosmetic).
+# The effective model is LitNet (weights: false): 3 x 500 layers, dropout 0, training
+# KL weight 0.01 (hardcoded), unweighted cross-entropy, AdamW lr 1e-3 (default), 200 epochs.
+{}

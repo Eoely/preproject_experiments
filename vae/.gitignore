@@ -1,0 +1,7 @@
+# Large or derived files stay out of git: inputs are rebuilt by scripts/prepare_data.py,
+# runs (checkpoints, embeddings, logs) by slurm/train_array.sbatch.
+data.ign/
+runs.ign/
+env/
+__pycache__/
+*.ckpt

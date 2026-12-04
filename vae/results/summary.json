@@ -1,0 +1,3476 @@
+{
+  "paper": {
+    "train_acc_max": 0.87,
+    "val_acc_max": 0.7,
+    "pca_r": 0.9,
+    "ad_cortex_r": 0.22
+  },
+  "alpha": 0.05,
+  "shipped": {
+    "pca_pc2_r": 0.9004807472229004,
+    "pca_pc2_p": 0.000999000999000999,
+    "ad_cortex_r": 0.24792055785655975,
+    "ad_cortex_p": 0.013986013986013986,
+    "ad_cortex_notebook_r": 0.2576788067817688,
+    "ad_cortex_notebook_p": 0.013986013986013986,
+    "ad_uniform_weights_r": 0.25558069348335266,
+    "ad_shuffled_mean_r": 0.25555123031139376,
+    "seeds": {
+      "Visual areas": {
+        "top3": [
+          "occipital pole",
+          "lingual gyrus",
+          "cuneus"
+        ],
+        "target_kept": 0.761811792268645,
+        "cortex_kept": 0.2137932285807599
+      },
+      "Frontal pole, cerebral cortex": {
+        "top3": [
+          "angular gyrus",
+          "supraparietal lobule",
+          "superior occipital gyrus"
+        ],
+        "target_kept": 0.44214876033057854,
+        "cortex_kept": 0.3674928330369779
+      },
+      "Primary motor area": {
+        "top3": [
+          "angular gyrus",
+          "middle frontal gyrus",
+          "supramarginal gyrus"
+        ],
+        "target_kept": 0.4513962530929657,
+        "cortex_kept": 0.4734005878724099
+      },
+      "Primary somatosensory area": {
+        "top3": [
+          "superior occipital gyrus",
+          "inferior occipital gyrus",
+          "angular gyrus"
+        ],
+        "target_kept": 0.5262018189692508,
+        "cortex_kept": 0.4387088580034111
+      },
+      "Primary auditory area": {
+        "top3": [
+          "occipital pole",
+          "superior occipital gyrus",
+          "inferior occipital gyrus"
+        ],
+        "target_kept": 0.34911242603550297,
+        "cortex_kept": 0.23193743876329062
+      },
+      "Anterior cingulate area": {
+        "top3": [
+          "angular gyrus",
+          "middle frontal gyrus",
+          "cingulate gyrus, caudal part"
+        ],
+        "target_kept": 0.4436396559529199,
+        "cortex_kept": 0.44313604528794864
+      },
+      "Orbital area": {
+        "top3": [
+          "inferior frontal gyrus, opercular part",
+          "cingulate gyrus, caudal part",
+          "angular gyrus"
+        ],
+        "target_kept": 0.2835888187556357,
+        "cortex_kept": 0.2996516311644954
+      }
+    }
+  },
+  "genes": {
+    "pca_pc2_r": 0.9389835596084595,
+    "pca_pc2_p": 0.000999000999000999,
+    "ad_cortex_r": 0.05359485745429993,
+    "ad_cortex_p": 0.3946053946053946,
+    "ad_cortex_notebook_r": 0.04783504083752632,
+    "ad_cortex_notebook_p": 0.45454545454545453,
+    "ad_uniform_weights_r": 0.03669760748744011,
+    "ad_shuffled_mean_r": 0.036632009297609326,
+    "seeds": {
+      "Visual areas": {
+        "top3": [
+          "angular gyrus",
+          "Inferior temporal gyrus",
+          "frontomarginal gyrus"
+        ],
+        "target_kept": 0.8466744761161005,
+        "cortex_kept": 0.8294988569147586
+      },
+      "Frontal pole, cerebral cortex": {
+        "top3": [
+          "Inferior temporal gyrus",
+          "angular gyrus",
+          "superior temporal gyrus"
+        ],
+        "target_kept": 0.9132231404958677,
+        "cortex_kept": 0.8535217911964292
+      },
+      "Primary motor area": {
+        "top3": [
+          "angular gyrus",
+          "inferior frontal gyrus, opercular part",
+          "paracentral lobule, caudal part"
+        ],
+        "target_kept": 0.8709791445740545,
+        "cortex_kept": 0.8811191348840585
+      },
+      "Primary somatosensory area": {
+        "top3": [
+          "angular gyrus",
+          "superior occipital gyrus",
+          "paracentral lobule, caudal part"
+        ],
+        "target_kept": 0.9744478129060199,
+        "cortex_kept": 0.8703959066661828
+      },
+      "Primary auditory area": {
+        "top3": [
+          "angular gyrus",
+          "lateral intermediate orbital gyrus",
+          "frontomarginal gyrus"
+        ],
+        "target_kept": 0.6775147928994083,
+        "cortex_kept": 0.8300250390100519
+      },
+      "Anterior cingulate area": {
+        "top3": [
+          "angular gyrus",
+          "inferior frontal gyrus, opercular part",
+          "olfactory bulb"
+        ],
+        "target_kept": 0.781349026708918,
+        "cortex_kept": 0.8380084914903654
+      },
+      "Orbital area": {
+        "top3": [
+          "posterior intermediate orbital gyrus",
+          "olfactory bulb",
+          "medial orbital gyrus"
+        ],
+        "target_kept": 0.9585211902614968,
+        "cortex_kept": 0.7371266828754944
+      }
+    }
+  },
+  "genes_maps_vs_shipped": {
+    "fig4d_diff_maps": {
+      "Primary somatosensory - primary motor": 0.9017708398279437,
+      "Primary auditory - primary somatosensory": 0.701379260340588,
+      "Temporal association - primary auditory": 0.9434483519076577,
+      "Secondary motor - primary motor": 0.9442227819460874,
+      "Supplemental somatosensory - primary somatosensory": 0.9017316437044643,
+      "Primary - association": 0.9186902472275487
+    },
+    "fig3_seed_translations": {
+      "Visual areas": 0.4215923216323747,
+      "Frontal pole, cerebral cortex": 0.6597109699345943,
+      "Primary motor area": 0.8994259543183311,
+      "Primary somatosensory area": 0.839928411306894,
+      "Primary auditory area": 0.4964466878855751,
+      "Anterior cingulate area": 0.8989676237628033,
+      "Orbital area": 0.7183888054534703
+    },
+    "fig4g_translated_pc2": 0.8990387127599893,
+    "fig5a_translated_ad_cortex": 0.7674687458250312
+  },
+  "arms": {
+    "paper": {
+      "runs": {
+        "paper_s0": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.8527104258537292,
+              "val_acc_max": 0.8191136121749878,
+              "train_acc_last": 0.8472799062728882,
+              "val_acc_last": 0.8175517320632935,
+              "train_acc_average": "macro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.8278950579621721,
+                "macro": 0.8933050993155198,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.817551737602499,
+                "macro": 0.8680502200332212,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 150,
+            "gpu": "Tesla V100-PCIE-16GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.9011793732643127,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.19762355089187622,
+            "ad_cortex_p": 0.016983016983016984,
+            "ad_cortex_notebook_r": 0.19883349537849426,
+            "ad_cortex_notebook_p": 0.015984015984015984,
+            "ad_uniform_weights_r": 0.1878025084733963,
+            "ad_shuffled_mean_r": 0.18772483706474305,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "angular gyrus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.5842769751399193,
+                "cortex_kept": 0.353104474362231
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "supramarginal gyrus",
+                  "angular gyrus",
+                  "frontomarginal gyrus"
+                ],
+                "target_kept": 0.6749311294765841,
+                "cortex_kept": 0.3703414740356352
+              },
+              "Primary motor area": {
+                "top3": [
+                  "inferior frontal gyrus, opercular part",
+                  "cingulate gyrus, caudal part",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.5068928950159067,
+                "cortex_kept": 0.4976775410966361
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "occipital pole",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.5262018189692508,
+                "cortex_kept": 0.5567913778713213
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "angular gyrus",
+                  "Inferior temporal gyrus"
+                ],
+                "target_kept": 0.14497041420118342,
+                "cortex_kept": 0.393239467285989
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "cingulate gyrus, caudal part",
+                  "precuneus",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.49615210502489815,
+                "cortex_kept": 0.4491417788583663
+              },
+              "Orbital area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "Inferior temporal gyrus"
+                ],
+                "target_kept": 0.7290351668169522,
+                "cortex_kept": 0.4310157128860181
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.9011691808700562,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.1976667046546936,
+            "ad_cortex_p": 0.016983016983016984,
+            "ad_cortex_notebook_r": 0.19886977970600128,
+            "ad_cortex_notebook_p": 0.015984015984015984,
+            "ad_uniform_weights_r": 0.1878553181886673,
+            "ad_shuffled_mean_r": 0.18777721062302588,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "angular gyrus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.5864896524795002,
+                "cortex_kept": 0.35471930906847626
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "supramarginal gyrus",
+                  "angular gyrus",
+                  "frontomarginal gyrus"
+                ],
+                "target_kept": 0.6694214876033058,
+                "cortex_kept": 0.3675109772471604
+              },
+              "Primary motor area": {
+                "top3": [
+                  "inferior frontal gyrus, opercular part",
+                  "cingulate gyrus, caudal part",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.5079533404029692,
+                "cortex_kept": 0.4978045505679138
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "occipital pole",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.5249025552187094,
+                "cortex_kept": 0.5559204557825598
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "angular gyrus",
+                  "Inferior temporal gyrus"
+                ],
+                "target_kept": 0.14497041420118342,
+                "cortex_kept": 0.3939289472729252
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "cingulate gyrus, caudal part",
+                  "precuneus",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.495246717971933,
+                "cortex_kept": 0.44676488732445474
+              },
+              "Orbital area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "Inferior temporal gyrus"
+                ],
+                "target_kept": 0.7312894499549143,
+                "cortex_kept": 0.43163261603222414
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.6043375430264327,
+              "Primary auditory - primary somatosensory": 0.634596790772289,
+              "Temporal association - primary auditory": 0.9438017321548156,
+              "Secondary motor - primary motor": 0.8253551946288986,
+              "Supplemental somatosensory - primary somatosensory": 0.9023567362307433,
+              "Primary - association": 0.8837822357728858
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.7434010380893763,
+              "Frontal pole, cerebral cortex": 0.6726516578503402,
+              "Primary motor area": 0.8663456557415216,
+              "Primary somatosensory area": 0.9053831205538548,
+              "Primary auditory area": 0.5542941149551537,
+              "Anterior cingulate area": 0.8228486207938318,
+              "Orbital area": 0.7438276331981181
+            },
+            "fig4g_translated_pc2": 0.8731037804088871,
+            "fig5a_translated_ad_cortex": 0.8653740330783635
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.699775,
+            "region_r": 0.888885,
+            "voxel_r_mu": 0.699795,
+            "voxel_r_z_vs_own_mu": 0.999959
+          }
+        },
+        "paper_s1": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.8543657064437866,
+              "val_acc_max": 0.8157945871353149,
+              "train_acc_last": 0.8498479723930359,
+              "val_acc_last": 0.7993947863578796,
+              "train_acc_average": "macro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.8055399633923124,
+                "macro": 0.8696926776464842,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.7993947676688793,
+                "macro": 0.8587385330114848,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 150,
+            "gpu": "Tesla V100-PCIE-16GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.901782751083374,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.19371028244495392,
+            "ad_cortex_p": 0.00999000999000999,
+            "ad_cortex_notebook_r": 0.20632369816303253,
+            "ad_cortex_notebook_p": 0.00999000999000999,
+            "ad_uniform_weights_r": 0.20746177434921265,
+            "ad_shuffled_mean_r": 0.20741232424974443,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "occipital pole"
+                ],
+                "target_kept": 0.44396720031237796,
+                "cortex_kept": 0.3242551801720071
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "supraparietal lobule",
+                  "temporal agranular insular cortex",
+                  "frontal operculum"
+                ],
+                "target_kept": 0.3209366391184573,
+                "cortex_kept": 0.33267409369670137
+              },
+              "Primary motor area": {
+                "top3": [
+                  "paracentral lobule, caudal part",
+                  "angular gyrus",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.6726758571933545,
+                "cortex_kept": 0.5654461661283884
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "paracentral lobule, caudal part",
+                  "superior occipital gyrus",
+                  "inferior occipital gyrus"
+                ],
+                "target_kept": 0.8544824599393677,
+                "cortex_kept": 0.5505134811481657
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.08284023668639054,
+                "cortex_kept": 0.39645099248829696
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "cingulate gyrus, caudal part",
+                  "paracingulate gyrus",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.6690810321412404,
+                "cortex_kept": 0.5173095765141343
+              },
+              "Orbital area": {
+                "top3": [
+                  "temporal agranular insular cortex",
+                  "limen insula",
+                  "temporal pole"
+                ],
+                "target_kept": 0.4504057709648332,
+                "cortex_kept": 0.3878506368617774
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.9017914533615112,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.1938396841287613,
+            "ad_cortex_p": 0.00999000999000999,
+            "ad_cortex_notebook_r": 0.2065008282661438,
+            "ad_cortex_notebook_p": 0.00999000999000999,
+            "ad_uniform_weights_r": 0.2075938582420349,
+            "ad_shuffled_mean_r": 0.20754424035549163,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "occipital pole"
+                ],
+                "target_kept": 0.45281790967070157,
+                "cortex_kept": 0.33024276953224224
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "supraparietal lobule",
+                  "temporal agranular insular cortex",
+                  "frontal operculum"
+                ],
+                "target_kept": 0.31267217630853994,
+                "cortex_kept": 0.32942628007402835
+              },
+              "Primary motor area": {
+                "top3": [
+                  "paracentral lobule, caudal part",
+                  "angular gyrus",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.6737363025804171,
+                "cortex_kept": 0.5674420292484668
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "paracentral lobule, caudal part",
+                  "superior occipital gyrus",
+                  "inferior occipital gyrus"
+                ],
+                "target_kept": 0.8544824599393677,
+                "cortex_kept": 0.5482454548753493
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.07988165680473373,
+                "cortex_kept": 0.3977029429908916
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "cingulate gyrus, caudal part",
+                  "paracingulate gyrus",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.6704391127206881,
+                "cortex_kept": 0.5207206880284502
+              },
+              "Orbital area": {
+                "top3": [
+                  "temporal agranular insular cortex",
+                  "limen insula",
+                  "temporal pole"
+                ],
+                "target_kept": 0.4499549143372408,
+                "cortex_kept": 0.3893928947272925
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.8293021865054746,
+              "Primary auditory - primary somatosensory": 0.6418605753011253,
+              "Temporal association - primary auditory": 0.9673359923902143,
+              "Secondary motor - primary motor": 0.892591101218276,
+              "Supplemental somatosensory - primary somatosensory": 0.8909245819953544,
+              "Primary - association": 0.8890380847048379
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.5558550591258834,
+              "Frontal pole, cerebral cortex": 0.5435879943436538,
+              "Primary motor area": 0.8030072028184282,
+              "Primary somatosensory area": 0.8377616692240213,
+              "Primary auditory area": 0.6499863001732704,
+              "Anterior cingulate area": 0.8654050487413482,
+              "Orbital area": 0.7135863482206922
+            },
+            "fig4g_translated_pc2": 0.8640389779846688,
+            "fig5a_translated_ad_cortex": 0.6568255446246135
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.685191,
+            "region_r": 0.810768,
+            "voxel_r_mu": 0.685252,
+            "voxel_r_z_vs_own_mu": 0.99989
+          }
+        },
+        "paper_s2": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.8540900945663452,
+              "val_acc_max": 0.8189184069633484,
+              "train_acc_last": 0.8490608930587769,
+              "val_acc_last": 0.8108161091804504,
+              "train_acc_average": "macro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.8256497864551556,
+                "macro": 0.891219462445935,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.8108160874658337,
+                "macro": 0.8688550456797663,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 150,
+            "gpu": "Tesla V100-PCIE-32GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.8115848898887634,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.23814956843852997,
+            "ad_cortex_p": 0.005994005994005994,
+            "ad_cortex_notebook_r": 0.24096092581748962,
+            "ad_cortex_notebook_p": 0.005994005994005994,
+            "ad_uniform_weights_r": 0.24178725481033325,
+            "ad_shuffled_mean_r": 0.2417165045440197,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "angular gyrus",
+                  "frontal pole"
+                ],
+                "target_kept": 0.5975530391774047,
+                "cortex_kept": 0.5111405450520738
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.6707988980716253,
+                "cortex_kept": 0.3050948942192546
+              },
+              "Primary motor area": {
+                "top3": [
+                  "angular gyrus",
+                  "precuneus",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.3184870979144574,
+                "cortex_kept": 0.44545850419131255
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "superior occipital gyrus",
+                  "supraparietal lobule",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.6587267215244694,
+                "cortex_kept": 0.4499582683165802
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.11242603550295859,
+                "cortex_kept": 0.3798671843814639
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "cingulate gyrus, caudal part",
+                  "angular gyrus",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.43911272068809415,
+                "cortex_kept": 0.4048336175926262
+              },
+              "Orbital area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.675834084761046,
+                "cortex_kept": 0.4480349820372319
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.811545729637146,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.23819679021835327,
+            "ad_cortex_p": 0.005994005994005994,
+            "ad_cortex_notebook_r": 0.2409878373146057,
+            "ad_cortex_notebook_p": 0.005994005994005994,
+            "ad_uniform_weights_r": 0.24183018505573273,
+            "ad_shuffled_mean_r": 0.2417595672607422,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "angular gyrus",
+                  "frontal pole"
+                ],
+                "target_kept": 0.5928673695171157,
+                "cortex_kept": 0.5062597525129731
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.6955922865013774,
+                "cortex_kept": 0.3217694233770004
+              },
+              "Primary motor area": {
+                "top3": [
+                  "angular gyrus",
+                  "precuneus",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.3167196889360198,
+                "cortex_kept": 0.44576695576441555
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "superior occipital gyrus",
+                  "supraparietal lobule",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.6591598094413166,
+                "cortex_kept": 0.4512102188191748
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.11242603550295859,
+                "cortex_kept": 0.37832492651594873
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "cingulate gyrus, caudal part",
+                  "angular gyrus",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.43866002716161157,
+                "cortex_kept": 0.4040897049751424
+              },
+              "Orbital area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.675834084761046,
+                "cortex_kept": 0.4471277715281054
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.9283414484322222,
+              "Primary auditory - primary somatosensory": 0.7133267927839386,
+              "Temporal association - primary auditory": 0.9205164953890242,
+              "Secondary motor - primary motor": 0.8973225659202834,
+              "Supplemental somatosensory - primary somatosensory": 0.5605446189463014,
+              "Primary - association": 0.8717054585084215
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.6078384021522621,
+              "Frontal pole, cerebral cortex": 0.6637599261080364,
+              "Primary motor area": 0.9368920315797971,
+              "Primary somatosensory area": 0.9443218685499188,
+              "Primary auditory area": 0.5855883457913205,
+              "Anterior cingulate area": 0.9223423196463223,
+              "Orbital area": 0.7174331253741107
+            },
+            "fig4g_translated_pc2": 0.8841649011878413,
+            "fig5a_translated_ad_cortex": 0.8856359128458575
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.688092,
+            "region_r": 0.837091,
+            "voxel_r_mu": 0.688171,
+            "voxel_r_z_vs_own_mu": 0.999857
+          }
+        },
+        "paper_s3": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.8540024757385254,
+              "val_acc_max": 0.817844569683075,
+              "train_acc_last": 0.8530144095420837,
+              "val_acc_last": 0.817844569683075,
+              "train_acc_average": "macro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.8289932885906041,
+                "macro": 0.8923198189207937,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.8178445919562671,
+                "macro": 0.8733054080693973,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 150,
+            "gpu": "Tesla V100-PCIE-32GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.8298622369766235,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.16380435228347778,
+            "ad_cortex_p": 0.07292707292707293,
+            "ad_cortex_notebook_r": 0.1750222146511078,
+            "ad_cortex_notebook_p": 0.06593406593406594,
+            "ad_uniform_weights_r": 0.1700434684753418,
+            "ad_shuffled_mean_r": 0.17004085347056389,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "planum temporale",
+                  "superior occipital gyrus",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.6484446179877652,
+                "cortex_kept": 0.435080015966905
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "frontal operculum",
+                  "inferior frontal gyrus, opercular part",
+                  "paracingulate gyrus"
+                ],
+                "target_kept": 0.29201101928374656,
+                "cortex_kept": 0.2839206009362412
+              },
+              "Primary motor area": {
+                "top3": [
+                  "angular gyrus",
+                  "inferior frontal gyrus, opercular part",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.33969600565570873,
+                "cortex_kept": 0.4334288928402947
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "angular gyrus",
+                  "supraparietal lobule",
+                  "planum temporale"
+                ],
+                "target_kept": 0.4235599826764833,
+                "cortex_kept": 0.574627136480749
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "planum temporale",
+                  "angular gyrus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.5946745562130178,
+                "cortex_kept": 0.48958522335522736
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "cingulate gyrus, caudal part",
+                  "angular gyrus",
+                  "lateral intermediate orbital gyrus"
+                ],
+                "target_kept": 0.4712539610683567,
+                "cortex_kept": 0.5431469318140582
+              },
+              "Orbital area": {
+                "top3": [
+                  "inferior frontal gyrus, opercular part",
+                  "paracingulate gyrus",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.3642921550946799,
+                "cortex_kept": 0.3417643429981493
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.8298437595367432,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.1638588011264801,
+            "ad_cortex_p": 0.07292707292707293,
+            "ad_cortex_notebook_r": 0.17507031559944153,
+            "ad_cortex_notebook_p": 0.06593406593406594,
+            "ad_uniform_weights_r": 0.17009702324867249,
+            "ad_shuffled_mean_r": 0.17009415984153747,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "planum temporale",
+                  "superior occipital gyrus",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.6526096576857998,
+                "cortex_kept": 0.4381826759081177
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "frontal operculum",
+                  "inferior frontal gyrus, opercular part",
+                  "paracingulate gyrus"
+                ],
+                "target_kept": 0.2975206611570248,
+                "cortex_kept": 0.2848822440759154
+              },
+              "Primary motor area": {
+                "top3": [
+                  "angular gyrus",
+                  "inferior frontal gyrus, opercular part",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.33934252386002123,
+                "cortex_kept": 0.43308415284682655
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "angular gyrus",
+                  "supraparietal lobule",
+                  "planum temporale"
+                ],
+                "target_kept": 0.42485924642702466,
+                "cortex_kept": 0.575244039626955
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "planum temporale",
+                  "angular gyrus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.6005917159763313,
+                "cortex_kept": 0.493195921181551
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "cingulate gyrus, caudal part",
+                  "angular gyrus",
+                  "lateral intermediate orbital gyrus"
+                ],
+                "target_kept": 0.4703485740153916,
+                "cortex_kept": 0.541332510795805
+              },
+              "Orbital area": {
+                "top3": [
+                  "inferior frontal gyrus, opercular part",
+                  "paracingulate gyrus",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.3606853020739405,
+                "cortex_kept": 0.33824436622273835
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.787929979078293,
+              "Primary auditory - primary somatosensory": 0.5597812767691168,
+              "Temporal association - primary auditory": 0.8982813929244737,
+              "Secondary motor - primary motor": 0.8632054616350586,
+              "Supplemental somatosensory - primary somatosensory": 0.8051267416397183,
+              "Primary - association": 0.8835113949824097
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.6676799350546558,
+              "Frontal pole, cerebral cortex": 0.6830062132921997,
+              "Primary motor area": 0.9179432199079507,
+              "Primary somatosensory area": 0.9213741092979717,
+              "Primary auditory area": 0.6454914509592212,
+              "Anterior cingulate area": 0.9010801400268617,
+              "Orbital area": 0.8188363185246447
+            },
+            "fig4g_translated_pc2": 0.8881791527797479,
+            "fig5a_translated_ad_cortex": 0.9113649211131104
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.686538,
+            "region_r": 0.84034,
+            "voxel_r_mu": 0.686559,
+            "voxel_r_z_vs_own_mu": 0.999951
+          }
+        },
+        "paper_s4": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.8553708791732788,
+              "val_acc_max": 0.8149160742759705,
+              "train_acc_last": 0.8553708791732788,
+              "val_acc_last": 0.8116946220397949,
+              "train_acc_average": "macro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.8255521659548505,
+                "macro": 0.8907753593602158,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.8116946505271379,
+                "macro": 0.865282812590746,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 150,
+            "gpu": "Tesla V100-PCIE-32GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.744931161403656,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.09183590114116669,
+            "ad_cortex_p": 0.24275724275724275,
+            "ad_cortex_notebook_r": 0.1026366651058197,
+            "ad_cortex_notebook_p": 0.2007992007992008,
+            "ad_uniform_weights_r": 0.09803986549377441,
+            "ad_shuffled_mean_r": 0.0979673294723034,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "Inferior temporal gyrus",
+                  "angular gyrus",
+                  "frontomarginal gyrus"
+                ],
+                "target_kept": 0.2672133281270337,
+                "cortex_kept": 0.34250825561563303
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "lateral intermediate orbital gyrus",
+                  "posterior intermediate orbital gyrus",
+                  "inferior frontal gyrus, opercular part"
+                ],
+                "target_kept": 0.08953168044077135,
+                "cortex_kept": 0.09790615814493595
+              },
+              "Primary motor area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "angular gyrus",
+                  "inferior frontal gyrus, opercular part"
+                ],
+                "target_kept": 0.36938847649346057,
+                "cortex_kept": 0.45772399027470334
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "angular gyrus",
+                  "superior occipital gyrus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.2732784755305327,
+                "cortex_kept": 0.44937765359073917
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "angular gyrus",
+                  "Inferior temporal gyrus",
+                  "precuneus"
+                ],
+                "target_kept": 0.09763313609467456,
+                "cortex_kept": 0.2764088979206735
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "angular gyrus",
+                  "Inferior temporal gyrus",
+                  "supramarginal gyrus"
+                ],
+                "target_kept": 0.44726120416478043,
+                "cortex_kept": 0.4881336865406249
+              },
+              "Orbital area": {
+                "top3": [
+                  "Short insular gyrus",
+                  "posterior intermediate orbital gyrus",
+                  "medial orbital gyrus"
+                ],
+                "target_kept": 0.521190261496844,
+                "cortex_kept": 0.12570308814457307
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.7448749542236328,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.0918641909956932,
+            "ad_cortex_p": 0.24275724275724275,
+            "ad_cortex_notebook_r": 0.10270345211029053,
+            "ad_cortex_notebook_p": 0.2007992007992008,
+            "ad_uniform_weights_r": 0.09806649386882782,
+            "ad_shuffled_mean_r": 0.0979940039664507,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "Inferior temporal gyrus",
+                  "angular gyrus",
+                  "frontomarginal gyrus"
+                ],
+                "target_kept": 0.2728101002212677,
+                "cortex_kept": 0.347806364988932
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "lateral intermediate orbital gyrus",
+                  "posterior intermediate orbital gyrus",
+                  "inferior frontal gyrus, opercular part"
+                ],
+                "target_kept": 0.081267217630854,
+                "cortex_kept": 0.09551112240084189
+              },
+              "Primary motor area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "angular gyrus",
+                  "inferior frontal gyrus, opercular part"
+                ],
+                "target_kept": 0.36868151290208556,
+                "cortex_kept": 0.4588489313060202
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "angular gyrus",
+                  "superior occipital gyrus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.27414465136422694,
+                "cortex_kept": 0.4500308451573103
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "angular gyrus",
+                  "Inferior temporal gyrus",
+                  "precuneus"
+                ],
+                "target_kept": 0.09763313609467456,
+                "cortex_kept": 0.2716914032732155
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "angular gyrus",
+                  "Inferior temporal gyrus",
+                  "supramarginal gyrus"
+                ],
+                "target_kept": 0.4490719782707107,
+                "cortex_kept": 0.4896033675654099
+              },
+              "Orbital area": {
+                "top3": [
+                  "Short insular gyrus",
+                  "posterior intermediate orbital gyrus",
+                  "medial orbital gyrus"
+                ],
+                "target_kept": 0.5229936880072137,
+                "cortex_kept": 0.1262655586602315
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.7574671169652211,
+              "Primary auditory - primary somatosensory": 0.7268220959867299,
+              "Temporal association - primary auditory": 0.9259093158667596,
+              "Secondary motor - primary motor": 0.9360713761087787,
+              "Supplemental somatosensory - primary somatosensory": 0.6269492989751004,
+              "Primary - association": 0.8348578441377983
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.6165509017428794,
+              "Frontal pole, cerebral cortex": 0.35764712481059363,
+              "Primary motor area": 0.8637428043640571,
+              "Primary somatosensory area": 0.889655863196927,
+              "Primary auditory area": 0.6364686285330704,
+              "Anterior cingulate area": 0.9041971740491604,
+              "Orbital area": 0.6134156866423411
+            },
+            "fig4g_translated_pc2": 0.7625917817980228,
+            "fig5a_translated_ad_cortex": 0.810569660584788
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.666573,
+            "region_r": 0.835721,
+            "voxel_r_mu": 0.666591,
+            "voxel_r_z_vs_own_mu": 0.999958
+          }
+        }
+      },
+      "criteria": {
+        "R1": {
+          "per_seed_significant": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "holds": true,
+          "abs_r": {
+            "mean": 0.837868082523346,
+            "min": 0.744931161403656,
+            "max": 0.901782751083374,
+            "n": 5
+          },
+          "paper_r": 0.9,
+          "paper_r_inside_seed_range": true
+        },
+        "R2": {
+          "per_seed_positive_and_significant": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "holds": false,
+          "r": {
+            "mean": 0.1770247310400009,
+            "min": 0.09183590114116669,
+            "max": 0.23814956843852997,
+            "n": 5
+          },
+          "paper_r": 0.22,
+          "paper_r_inside_seed_range": true
+        },
+        "T1": {
+          "vs_shipped": {
+            "paper_s0": 0.699775,
+            "paper_s1": 0.685191,
+            "paper_s2": 0.688092,
+            "paper_s3": 0.686538,
+            "paper_s4": 0.666573
+          },
+          "seed_vs_seed": {
+            "mean": 0.6819518,
+            "min": 0.651119,
+            "max": 0.715995,
+            "n": 10
+          },
+          "holds_per_seed": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "holds": true,
+          "region_level": {
+            "vs_shipped": {
+              "mean": 0.8425610000000001,
+              "min": 0.810768,
+              "max": 0.888885,
+              "n": 5
+            },
+            "seed_vs_seed": {
+              "mean": 0.8496405000000001,
+              "min": 0.778645,
+              "max": 0.889934,
+              "n": 10
+            }
+          }
+        }
+      }
+    },
+    "repo": {
+      "runs": {
+        "repo_s0": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.9776204824447632,
+              "val_acc_max": 0.9208316802978516,
+              "train_acc_last": 0.9756925106048584,
+              "val_acc_last": 0.9179031848907472,
+              "train_acc_average": "micro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.9818425869432581,
+                "macro": 0.9760989481124963,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.9179031628270207,
+                "macro": 0.8923364644853621,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 200,
+            "gpu": "Tesla V100-PCIE-32GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.8736273646354675,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.1430371105670929,
+            "ad_cortex_p": 0.27372627372627373,
+            "ad_cortex_notebook_r": 0.13835670053958893,
+            "ad_cortex_notebook_p": 0.2867132867132867,
+            "ad_uniform_weights_r": 0.13969968259334564,
+            "ad_shuffled_mean_r": 0.1395879054069519,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "occipital pole",
+                  "frontomarginal gyrus",
+                  "lingual gyrus"
+                ],
+                "target_kept": 0.7144344657035012,
+                "cortex_kept": 0.3312769895126465
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "supramarginal gyrus",
+                  "supraparietal lobule",
+                  "paracentral lobule, rostral part"
+                ],
+                "target_kept": 0.0,
+                "cortex_kept": 0.08378996262292703
+              },
+              "Primary motor area": {
+                "top3": [
+                  "superior frontal gyrus",
+                  "paracentral lobule, rostral part",
+                  "inferior frontal gyrus, opercular part"
+                ],
+                "target_kept": 0.16224814422057265,
+                "cortex_kept": 0.19163914794788983
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "inferior occipital gyrus",
+                  "paracentral lobule, caudal part",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.8635773061931572,
+                "cortex_kept": 0.5172369996734042
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "occipital pole",
+                  "cuneus",
+                  "inferior occipital gyrus"
+                ],
+                "target_kept": 0.4349112426035503,
+                "cortex_kept": 0.31866676343578765
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "rostral gyrus"
+                ],
+                "target_kept": 0.49705749207786326,
+                "cortex_kept": 0.2407192364916355
+              },
+              "Orbital area": {
+                "top3": [
+                  "rostral gyrus",
+                  "limen insula",
+                  "Short insular gyrus"
+                ],
+                "target_kept": 0.20829576194770064,
+                "cortex_kept": 0.09841419603004681
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.8736273050308228,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.14295607805252075,
+            "ad_cortex_p": 0.27472527472527475,
+            "ad_cortex_notebook_r": 0.1382911056280136,
+            "ad_cortex_notebook_p": 0.28771228771228774,
+            "ad_uniform_weights_r": 0.1396145224571228,
+            "ad_shuffled_mean_r": 0.13950221851468086,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "occipital pole",
+                  "frontomarginal gyrus",
+                  "lingual gyrus"
+                ],
+                "target_kept": 0.7124821033450475,
+                "cortex_kept": 0.32998875058968685
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "supramarginal gyrus",
+                  "supraparietal lobule",
+                  "paracentral lobule, rostral part"
+                ],
+                "target_kept": 0.0,
+                "cortex_kept": 0.08591283521428313
+              },
+              "Primary motor area": {
+                "top3": [
+                  "superior frontal gyrus",
+                  "paracentral lobule, rostral part",
+                  "inferior frontal gyrus, opercular part"
+                ],
+                "target_kept": 0.1633085896076352,
+                "cortex_kept": 0.19254635845701637
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "inferior occipital gyrus",
+                  "paracentral lobule, caudal part",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.8648765699436985,
+                "cortex_kept": 0.5173277207243169
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "occipital pole",
+                  "cuneus",
+                  "inferior occipital gyrus"
+                ],
+                "target_kept": 0.4437869822485207,
+                "cortex_kept": 0.32186014442791305
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "rostral gyrus"
+                ],
+                "target_kept": 0.49615210502489815,
+                "cortex_kept": 0.23995717966396923
+              },
+              "Orbital area": {
+                "top3": [
+                  "rostral gyrus",
+                  "limen insula",
+                  "Short insular gyrus"
+                ],
+                "target_kept": 0.20829576194770064,
+                "cortex_kept": 0.09772471604311064
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.787284097304525,
+              "Primary auditory - primary somatosensory": 0.6085268952688656,
+              "Temporal association - primary auditory": 0.9211956698401028,
+              "Secondary motor - primary motor": 0.6308228108313333,
+              "Supplemental somatosensory - primary somatosensory": 0.8143551046097849,
+              "Primary - association": 0.8570820943493571
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.61420054625135,
+              "Frontal pole, cerebral cortex": 0.34607423228622763,
+              "Primary motor area": 0.7421562884167832,
+              "Primary somatosensory area": 0.8649906644845811,
+              "Primary auditory area": 0.5509637680376939,
+              "Anterior cingulate area": 0.413034535889341,
+              "Orbital area": 0.5159030014587973
+            },
+            "fig4g_translated_pc2": 0.868885426827998,
+            "fig5a_translated_ad_cortex": 0.6656441943621457
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.466996,
+            "region_r": 0.668349,
+            "voxel_r_mu": 0.467037,
+            "voxel_r_z_vs_own_mu": 0.999915
+          }
+        },
+        "repo_s1": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.9772544503211976,
+              "val_acc_max": 0.9275673627853394,
+              "train_acc_last": 0.9763758182525636,
+              "val_acc_last": 0.9249316453933716,
+              "train_acc_average": "micro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.9812080536912752,
+                "macro": 0.9752478943297865,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.9249316673174541,
+                "macro": 0.8884846472604352,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 200,
+            "gpu": "Tesla V100-PCIE-16GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.8536653518676758,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.2911053001880646,
+            "ad_cortex_p": 0.013986013986013986,
+            "ad_cortex_notebook_r": 0.28964874148368835,
+            "ad_cortex_notebook_p": 0.017982017982017984,
+            "ad_uniform_weights_r": 0.27948859333992004,
+            "ad_shuffled_mean_r": 0.2795076879858971,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "supraparietal lobule",
+                  "angular gyrus",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.4068723155017571,
+                "cortex_kept": 0.3371194251914214
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "body of caudate CaB",
+                  "substantia nigra",
+                  "pons"
+                ],
+                "target_kept": 0.0,
+                "cortex_kept": 0.18953441956671627
+              },
+              "Primary motor area": {
+                "top3": [
+                  "precuneus",
+                  "planum temporale",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.26334393778720394,
+                "cortex_kept": 0.33194832528940016
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "planum temporale",
+                  "paracentral lobule, caudal part",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.9337375487223907,
+                "cortex_kept": 0.5826831658017927
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "olfactory bulb",
+                  "inferior frontal gyrus",
+                  "middle frontal gyrus"
+                ],
+                "target_kept": 0.19230769230769232,
+                "cortex_kept": 0.27185470116485827
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.5074694431869624,
+                "cortex_kept": 0.3432340240229343
+              },
+              "Orbital area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "Short insular gyrus",
+                  "paracingulate gyrus"
+                ],
+                "target_kept": 0.35437330928764654,
+                "cortex_kept": 0.19301810792176216
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.8536536693572998,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.2911509871482849,
+            "ad_cortex_p": 0.013986013986013986,
+            "ad_cortex_notebook_r": 0.2897116243839264,
+            "ad_cortex_notebook_p": 0.017982017982017984,
+            "ad_uniform_weights_r": 0.2795390188694,
+            "ad_shuffled_mean_r": 0.2795577871799469,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "supraparietal lobule",
+                  "angular gyrus",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.40674215801119357,
+                "cortex_kept": 0.33755488623580215
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "body of caudate CaB",
+                  "substantia nigra",
+                  "pons"
+                ],
+                "target_kept": 0.0,
+                "cortex_kept": 0.18882679536959757
+              },
+              "Primary motor area": {
+                "top3": [
+                  "precuneus",
+                  "planum temporale",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.2644043831742665,
+                "cortex_kept": 0.3338353231483834
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "planum temporale",
+                  "paracentral lobule, caudal part",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.9341706366392377,
+                "cortex_kept": 0.5831186268461734
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "olfactory bulb",
+                  "inferior frontal gyrus",
+                  "middle frontal gyrus"
+                ],
+                "target_kept": 0.1952662721893491,
+                "cortex_kept": 0.2757557063541024
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.5056586690810322,
+                "cortex_kept": 0.34161918931668905
+              },
+              "Orbital area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "Short insular gyrus",
+                  "paracingulate gyrus"
+                ],
+                "target_kept": 0.34941388638412985,
+                "cortex_kept": 0.18998802482127952
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.6881834660528732,
+              "Primary auditory - primary somatosensory": 0.4658344704992814,
+              "Temporal association - primary auditory": 0.8537652650258951,
+              "Secondary motor - primary motor": 0.8062268280609152,
+              "Supplemental somatosensory - primary somatosensory": 0.8077568087155266,
+              "Primary - association": 0.8345865130808632
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.581647590740824,
+              "Frontal pole, cerebral cortex": -0.14724220011909112,
+              "Primary motor area": 0.7791125380248766,
+              "Primary somatosensory area": 0.8900750636238294,
+              "Primary auditory area": 0.14864864850832912,
+              "Anterior cingulate area": 0.6323314192473534,
+              "Orbital area": 0.5189057010875707
+            },
+            "fig4g_translated_pc2": 0.8990749461509936,
+            "fig5a_translated_ad_cortex": 0.78269542884771
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.485735,
+            "region_r": 0.676704,
+            "voxel_r_mu": 0.48576,
+            "voxel_r_z_vs_own_mu": 0.999913
+          }
+        },
+        "repo_s2": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.9779133796691896,
+              "val_acc_max": 0.9279578328132628,
+              "train_acc_last": 0.9752044081687928,
+              "val_acc_last": 0.9211245775222778,
+              "train_acc_average": "micro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.9789627821842587,
+                "macro": 0.9703331910809205,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.9211245607184694,
+                "macro": 0.8842243043394085,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 200,
+            "gpu": "Tesla V100-PCIE-16GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.8757393956184387,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.17223064601421356,
+            "ad_cortex_p": 0.054945054945054944,
+            "ad_cortex_notebook_r": 0.19089089334011078,
+            "ad_cortex_notebook_p": 0.04695304695304695,
+            "ad_uniform_weights_r": 0.15518666803836823,
+            "ad_shuffled_mean_r": 0.1552838110923767,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "planum temporale",
+                  "superior occipital gyrus",
+                  "occipital pole"
+                ],
+                "target_kept": 0.4748145255759469,
+                "cortex_kept": 0.22734695358711035
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "supraparietal lobule",
+                  "supramarginal gyrus",
+                  "middle temporal gyrus"
+                ],
+                "target_kept": 0.12672176308539945,
+                "cortex_kept": 0.2869688282469064
+              },
+              "Primary motor area": {
+                "top3": [
+                  "superior frontal gyrus",
+                  "frontomarginal gyrus",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.26687875574407915,
+                "cortex_kept": 0.3218782886380956
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "planum temporale",
+                  "parietal operculum",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.9398007795582504,
+                "cortex_kept": 0.6770874913815002
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "middle frontal gyrus",
+                  "angular gyrus",
+                  "frontal operculum"
+                ],
+                "target_kept": 0.08875739644970414,
+                "cortex_kept": 0.09921254127807816
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.22770484382073336,
+                "cortex_kept": 0.19866095728852923
+              },
+              "Orbital area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "temporal agranular insular cortex"
+                ],
+                "target_kept": 0.6816952209197475,
+                "cortex_kept": 0.27053017382153355
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.8757629990577698,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.17210422456264496,
+            "ad_cortex_p": 0.055944055944055944,
+            "ad_cortex_notebook_r": 0.19076693058013916,
+            "ad_cortex_notebook_p": 0.04695304695304695,
+            "ad_uniform_weights_r": 0.15505200624465942,
+            "ad_shuffled_mean_r": 0.1551508790254593,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "planum temporale",
+                  "superior occipital gyrus",
+                  "occipital pole"
+                ],
+                "target_kept": 0.4753351555382012,
+                "cortex_kept": 0.22694778096309468
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "supraparietal lobule",
+                  "supramarginal gyrus",
+                  "middle temporal gyrus"
+                ],
+                "target_kept": 0.1322314049586777,
+                "cortex_kept": 0.29001705555757157
+              },
+              "Primary motor area": {
+                "top3": [
+                  "superior frontal gyrus",
+                  "frontomarginal gyrus",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.2644043831742665,
+                "cortex_kept": 0.3184127444932322
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "planum temporale",
+                  "parietal operculum",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.9428323949761802,
+                "cortex_kept": 0.6806981892078238
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "middle frontal gyrus",
+                  "angular gyrus",
+                  "frontal operculum"
+                ],
+                "target_kept": 0.08875739644970414,
+                "cortex_kept": 0.0956381318721196
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.23132639203259395,
+                "cortex_kept": 0.2004028014660522
+              },
+              "Orbital area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "temporal agranular insular cortex"
+                ],
+                "target_kept": 0.6785392245266005,
+                "cortex_kept": 0.2678629749247015
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.7957427399521345,
+              "Primary auditory - primary somatosensory": 0.6260785919315758,
+              "Temporal association - primary auditory": 0.8416858006830161,
+              "Secondary motor - primary motor": 0.5693542657981129,
+              "Supplemental somatosensory - primary somatosensory": 0.643402271540291,
+              "Primary - association": 0.8283899674610727
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.5845838073981796,
+              "Frontal pole, cerebral cortex": 0.515243929498306,
+              "Primary motor area": 0.8348639053759578,
+              "Primary somatosensory area": 0.9082119278207829,
+              "Primary auditory area": 0.376106431701967,
+              "Anterior cingulate area": 0.6359629520321443,
+              "Orbital area": 0.51024590754978
+            },
+            "fig4g_translated_pc2": 0.8533960816139664,
+            "fig5a_translated_ad_cortex": 0.7658407256143602
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.474591,
+            "region_r": 0.726219,
+            "voxel_r_mu": 0.474618,
+            "voxel_r_z_vs_own_mu": 0.999913
+          }
+        },
+        "repo_s3": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.9760097861289978,
+              "val_acc_max": 0.92463880777359,
+              "train_acc_last": 0.9756436944007874,
+              "val_acc_last": 0.9196602702140808,
+              "train_acc_average": "micro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.9772300183038438,
+                "macro": 0.96935656594072,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.919660288949629,
+                "macro": 0.8904089137604736,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 200,
+            "gpu": "Tesla V100-PCIE-32GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.8844825029373169,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.2319675087928772,
+            "ad_cortex_p": 0.02197802197802198,
+            "ad_cortex_notebook_r": 0.23323866724967957,
+            "ad_cortex_notebook_p": 0.023976023976023976,
+            "ad_uniform_weights_r": 0.22353984415531158,
+            "ad_shuffled_mean_r": 0.22350708916783332,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "planum temporale",
+                  "superior occipital gyrus",
+                  "occipital pole"
+                ],
+                "target_kept": 0.7588181699856826,
+                "cortex_kept": 0.3611242152629096
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "lateral posterior nucleus of thalamus",
+                  "ventral posterior lateral nucleus",
+                  "cerebellar area VIIb"
+                ],
+                "target_kept": 0.11019283746556474,
+                "cortex_kept": 0.20591864136154153
+              },
+              "Primary motor area": {
+                "top3": [
+                  "planum temporale",
+                  "anterior intermediate orbital gyrus",
+                  "superior frontal gyrus"
+                ],
+                "target_kept": 0.14492753623188406,
+                "cortex_kept": 0.21714990746452806
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "planum temporale",
+                  "supraparietal lobule",
+                  "occipital pole"
+                ],
+                "target_kept": 0.7453443048938935,
+                "cortex_kept": 0.42622564139783
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "planum temporale",
+                  "supraparietal lobule",
+                  "inferior frontal gyrus"
+                ],
+                "target_kept": 0.08875739644970414,
+                "cortex_kept": 0.1860144427913053
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "precuneus"
+                ],
+                "target_kept": 0.33499320959710277,
+                "cortex_kept": 0.4023115723772544
+              },
+              "Orbital area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "medial orbital gyrus",
+                  "frontal pole"
+                ],
+                "target_kept": 0.6438232642019838,
+                "cortex_kept": 0.25889973509453135
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.8844652771949768,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.23201774060726166,
+            "ad_cortex_p": 0.02197802197802198,
+            "ad_cortex_notebook_r": 0.23327752947807312,
+            "ad_cortex_notebook_p": 0.023976023976023976,
+            "ad_uniform_weights_r": 0.2235773205757141,
+            "ad_shuffled_mean_r": 0.22354405447840692,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "planum temporale",
+                  "superior occipital gyrus",
+                  "occipital pole"
+                ],
+                "target_kept": 0.756215020174411,
+                "cortex_kept": 0.35961824581775953
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "lateral posterior nucleus of thalamus",
+                  "ventral posterior lateral nucleus",
+                  "cerebellar area VIIb"
+                ],
+                "target_kept": 0.10881542699724518,
+                "cortex_kept": 0.20267082773886852
+              },
+              "Primary motor area": {
+                "top3": [
+                  "planum temporale",
+                  "anterior intermediate orbital gyrus",
+                  "superior frontal gyrus"
+                ],
+                "target_kept": 0.14068575468363378,
+                "cortex_kept": 0.21419240120477556
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "planum temporale",
+                  "supraparietal lobule",
+                  "occipital pole"
+                ],
+                "target_kept": 0.7466435686444348,
+                "cortex_kept": 0.42629821823856007
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "planum temporale",
+                  "supraparietal lobule",
+                  "inferior frontal gyrus"
+                ],
+                "target_kept": 0.08875739644970414,
+                "cortex_kept": 0.18316580179264796
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "precuneus"
+                ],
+                "target_kept": 0.33635129017655047,
+                "cortex_kept": 0.4039082628733171
+              },
+              "Orbital area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "medial orbital gyrus",
+                  "frontal pole"
+                ],
+                "target_kept": 0.633453561767358,
+                "cortex_kept": 0.250444533149472
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.7423471871168352,
+              "Primary auditory - primary somatosensory": 0.4916207890034018,
+              "Temporal association - primary auditory": 0.8669590310360814,
+              "Secondary motor - primary motor": 0.7435555674152995,
+              "Supplemental somatosensory - primary somatosensory": 0.784123489706293,
+              "Primary - association": 0.8231062664847012
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.6148784971456398,
+              "Frontal pole, cerebral cortex": -0.05103026074957243,
+              "Primary motor area": 0.6748814246517697,
+              "Primary somatosensory area": 0.8780895345610804,
+              "Primary auditory area": 0.23783324653221624,
+              "Anterior cingulate area": 0.8329753396460832,
+              "Orbital area": 0.5388748929444577
+            },
+            "fig4g_translated_pc2": 0.8761304286179796,
+            "fig5a_translated_ad_cortex": 0.7013513682133148
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.496401,
+            "region_r": 0.738125,
+            "voxel_r_mu": 0.496438,
+            "voxel_r_z_vs_own_mu": 0.999903
+          }
+        },
+        "repo_s4": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.9778157472610474,
+              "val_acc_max": 0.9213197827339172,
+              "train_acc_last": 0.9778157472610474,
+              "val_acc_last": 0.91643887758255,
+              "train_acc_average": "micro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.9800854179377669,
+                "macro": 0.9765720420069548,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.9164388910581804,
+                "macro": 0.8866054621921222,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 200,
+            "gpu": "Tesla V100-PCIE-16GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.9171392321586609,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.2100456804037094,
+            "ad_cortex_p": 0.028971028971028972,
+            "ad_cortex_notebook_r": 0.21511436998844147,
+            "ad_cortex_notebook_p": 0.03596403596403597,
+            "ad_uniform_weights_r": 0.20584864914417267,
+            "ad_shuffled_mean_r": 0.2058201637864113,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "occipital pole",
+                  "superior occipital gyrus",
+                  "lingual gyrus"
+                ],
+                "target_kept": 0.8496680983990629,
+                "cortex_kept": 0.34466741662735423
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "anterior intermediate orbital gyrus",
+                  "medial orbital gyrus",
+                  "superior frontal gyrus"
+                ],
+                "target_kept": 0.15013774104683195,
+                "cortex_kept": 0.15065137714555285
+              },
+              "Primary motor area": {
+                "top3": [
+                  "paracentral lobule, rostral part",
+                  "inferior frontal gyrus, opercular part",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.4669494521032167,
+                "cortex_kept": 0.33247450738469353
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "occipital pole",
+                  "cuneus",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.9346037245560849,
+                "cortex_kept": 0.4697898900460863
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "occipital pole",
+                  "lingual gyrus",
+                  "cuneus"
+                ],
+                "target_kept": 0.05621301775147929,
+                "cortex_kept": 0.2215952389592481
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "cingulate gyrus, caudal part",
+                  "inferior frontal gyrus, opercular part",
+                  "paracingulate gyrus"
+                ],
+                "target_kept": 0.5147125396106835,
+                "cortex_kept": 0.33860725042638895
+              },
+              "Orbital area": {
+                "top3": [
+                  "medial orbital gyrus",
+                  "frontal pole",
+                  "frontal operculum"
+                ],
+                "target_kept": 0.5739404869251578,
+                "cortex_kept": 0.20927532024530973
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.9171580076217651,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.20998001098632812,
+            "ad_cortex_p": 0.028971028971028972,
+            "ad_cortex_notebook_r": 0.21505531668663025,
+            "ad_cortex_notebook_p": 0.03596403596403597,
+            "ad_uniform_weights_r": 0.20575957000255585,
+            "ad_shuffled_mean_r": 0.2057308416068554,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "occipital pole",
+                  "superior occipital gyrus",
+                  "lingual gyrus"
+                ],
+                "target_kept": 0.8518807757386437,
+                "cortex_kept": 0.34795151867039226
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "anterior intermediate orbital gyrus",
+                  "medial orbital gyrus",
+                  "superior frontal gyrus"
+                ],
+                "target_kept": 0.15013774104683195,
+                "cortex_kept": 0.14976231084660885
+              },
+              "Primary motor area": {
+                "top3": [
+                  "paracentral lobule, rostral part",
+                  "inferior frontal gyrus, opercular part",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.4708377518557794,
+                "cortex_kept": 0.3354320136444461
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "occipital pole",
+                  "cuneus",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.9346037245560849,
+                "cortex_kept": 0.46812062270929344
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "occipital pole",
+                  "lingual gyrus",
+                  "cuneus"
+                ],
+                "target_kept": 0.05621301775147929,
+                "cortex_kept": 0.22184925790180354
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "cingulate gyrus, caudal part",
+                  "inferior frontal gyrus, opercular part",
+                  "paracingulate gyrus"
+                ],
+                "target_kept": 0.5151652331371661,
+                "cortex_kept": 0.3369379830895961
+              },
+              "Orbital area": {
+                "top3": [
+                  "medial orbital gyrus",
+                  "frontal pole",
+                  "frontal operculum"
+                ],
+                "target_kept": 0.5721370604147881,
+                "cortex_kept": 0.20746089922705666
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.8395759520637888,
+              "Primary auditory - primary somatosensory": 0.721911157189432,
+              "Temporal association - primary auditory": 0.9252057287933579,
+              "Secondary motor - primary motor": 0.8382539519158981,
+              "Supplemental somatosensory - primary somatosensory": 0.6875149986236347,
+              "Primary - association": 0.8461563143600183
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.6645784349653322,
+              "Frontal pole, cerebral cortex": 0.32985939568310346,
+              "Primary motor area": 0.7977558783860006,
+              "Primary somatosensory area": 0.8631985645426299,
+              "Primary auditory area": 0.5556692924771807,
+              "Anterior cingulate area": 0.8007248164817787,
+              "Orbital area": 0.30838093922724497
+            },
+            "fig4g_translated_pc2": 0.886680720330188,
+            "fig5a_translated_ad_cortex": 0.7065903464785017
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.463579,
+            "region_r": 0.614707,
+            "voxel_r_mu": 0.463618,
+            "voxel_r_z_vs_own_mu": 0.999889
+          }
+        }
+      },
+      "criteria": {
+        "R1": {
+          "per_seed_significant": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "holds": true,
+          "abs_r": {
+            "mean": 0.880930769443512,
+            "min": 0.8536653518676758,
+            "max": 0.9171392321586609,
+            "n": 5
+          },
+          "paper_r": 0.9,
+          "paper_r_inside_seed_range": true
+        },
+        "R2": {
+          "per_seed_positive_and_significant": [
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "holds": false,
+          "r": {
+            "mean": 0.20967724919319153,
+            "min": 0.1430371105670929,
+            "max": 0.2911053001880646,
+            "n": 5
+          },
+          "paper_r": 0.22,
+          "paper_r_inside_seed_range": true
+        },
+        "T1": {
+          "vs_shipped": {
+            "repo_s0": 0.466996,
+            "repo_s1": 0.485735,
+            "repo_s2": 0.474591,
+            "repo_s3": 0.496401,
+            "repo_s4": 0.463579
+          },
+          "seed_vs_seed": {
+            "mean": 0.5160790000000001,
+            "min": 0.504613,
+            "max": 0.535074,
+            "n": 10
+          },
+          "holds_per_seed": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "holds": false,
+          "region_level": {
+            "vs_shipped": {
+              "mean": 0.6848208,
+              "min": 0.614707,
+              "max": 0.738125,
+              "n": 5
+            },
+            "seed_vs_seed": {
+              "mean": 0.742899,
+              "min": 0.706583,
+              "max": 0.807775,
+              "n": 10
+            }
+          }
+        }
+      }
+    },
+    "paper_literal": {
+      "runs": {
+        "paper_literal_s0": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.8193346261978149,
+              "val_acc_max": 0.842346727848053,
+              "train_acc_last": 0.8145060539245605,
+              "val_acc_last": 0.8396134376525879,
+              "train_acc_average": "macro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.8503721781574131,
+                "macro": 0.8839969722609504,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.8396134322530262,
+                "macro": 0.8542595286067285,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 150,
+            "gpu": "Tesla V100-PCIE-16GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.8605526685714722,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.2560568153858185,
+            "ad_cortex_p": 0.006993006993006993,
+            "ad_cortex_notebook_r": 0.26448166370391846,
+            "ad_cortex_notebook_p": 0.005994005994005994,
+            "ad_uniform_weights_r": 0.2649267911911011,
+            "ad_shuffled_mean_r": 0.26489745497703554,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "supraparietal lobule",
+                  "frontomarginal gyrus",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.32734608876740856,
+                "cortex_kept": 0.44239213267046484
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "supraparietal lobule",
+                  "angular gyrus",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.4256198347107438,
+                "cortex_kept": 0.4711507058097761
+              },
+              "Primary motor area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "angular gyrus",
+                  "supramarginal gyrus"
+                ],
+                "target_kept": 0.5376458112407211,
+                "cortex_kept": 0.6010088180861487
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "superior occipital gyrus",
+                  "precuneus"
+                ],
+                "target_kept": 0.8770030316154179,
+                "cortex_kept": 0.6979533330914105
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "angular gyrus",
+                  "supramarginal gyrus"
+                ],
+                "target_kept": 0.39644970414201186,
+                "cortex_kept": 0.49468374641651847
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "angular gyrus",
+                  "frontal pole",
+                  "middle frontal gyrus"
+                ],
+                "target_kept": 0.48030783159800816,
+                "cortex_kept": 0.5760786732953515
+              },
+              "Orbital area": {
+                "top3": [
+                  "paracingulate gyrus",
+                  "frontal operculum",
+                  "Short insular gyrus"
+                ],
+                "target_kept": 0.6289449954914337,
+                "cortex_kept": 0.42546358457016364
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.8605838418006897,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.2560540735721588,
+            "ad_cortex_p": 0.006993006993006993,
+            "ad_cortex_notebook_r": 0.2644851803779602,
+            "ad_cortex_notebook_p": 0.005994005994005994,
+            "ad_uniform_weights_r": 0.26493561267852783,
+            "ad_shuffled_mean_r": 0.26490610122680663,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "supraparietal lobule",
+                  "frontomarginal gyrus",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.3242223089938826,
+                "cortex_kept": 0.43943462641071235
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "supraparietal lobule",
+                  "angular gyrus",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.4132231404958678,
+                "cortex_kept": 0.4681569111296585
+              },
+              "Primary motor area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "angular gyrus",
+                  "supramarginal gyrus"
+                ],
+                "target_kept": 0.5376458112407211,
+                "cortex_kept": 0.6025692201618463
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "superior occipital gyrus",
+                  "precuneus"
+                ],
+                "target_kept": 0.8826331745344305,
+                "cortex_kept": 0.6999310520013063
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "angular gyrus",
+                  "supramarginal gyrus"
+                ],
+                "target_kept": 0.39349112426035504,
+                "cortex_kept": 0.4888231665275611
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "angular gyrus",
+                  "frontal pole",
+                  "middle frontal gyrus"
+                ],
+                "target_kept": 0.4789497510185604,
+                "cortex_kept": 0.5748085785825743
+              },
+              "Orbital area": {
+                "top3": [
+                  "paracingulate gyrus",
+                  "frontal operculum",
+                  "Short insular gyrus"
+                ],
+                "target_kept": 0.630297565374211,
+                "cortex_kept": 0.4259171898247269
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.669996488565019,
+              "Primary auditory - primary somatosensory": 0.6284540783630268,
+              "Temporal association - primary auditory": 0.940504478268965,
+              "Secondary motor - primary motor": 0.9373725060636202,
+              "Supplemental somatosensory - primary somatosensory": 0.8166243075476204,
+              "Primary - association": 0.8708193476194664
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.47660359782283895,
+              "Frontal pole, cerebral cortex": 0.6414359835568982,
+              "Primary motor area": 0.9205377981141009,
+              "Primary somatosensory area": 0.9035439440458491,
+              "Primary auditory area": 0.5288874516625844,
+              "Anterior cingulate area": 0.9248073245268561,
+              "Orbital area": 0.7476035483481689
+            },
+            "fig4g_translated_pc2": 0.8741741093262402,
+            "fig5a_translated_ad_cortex": 0.8611397916408601
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.69937,
+            "region_r": 0.813916,
+            "voxel_r_mu": 0.699493,
+            "voxel_r_z_vs_own_mu": 0.999765
+          }
+        },
+        "paper_literal_s1": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.8195576667785645,
+              "val_acc_max": 0.8424443602561951,
+              "train_acc_last": 0.8195576667785645,
+              "val_acc_last": 0.8408824801445007,
+              "train_acc_average": "macro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.84568639414277,
+                "macro": 0.8820456341990088,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.840882467786021,
+                "macro": 0.8670087915798929,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 150,
+            "gpu": "Tesla V100-PCIE-16GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.8311961889266968,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.1505211591720581,
+            "ad_cortex_p": 0.027972027972027972,
+            "ad_cortex_notebook_r": 0.15466801822185516,
+            "ad_cortex_notebook_p": 0.024975024975024976,
+            "ad_uniform_weights_r": 0.13428741693496704,
+            "ad_shuffled_mean_r": 0.13418848633766176,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "angular gyrus",
+                  "precuneus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.6120005206299622,
+                "cortex_kept": 0.38551003374823095
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "olfactory bulb",
+                  "frontal pole",
+                  "Inferior temporal gyrus"
+                ],
+                "target_kept": 0.6225895316804407,
+                "cortex_kept": 0.2832311209493051
+              },
+              "Primary motor area": {
+                "top3": [
+                  "inferior frontal gyrus, opercular part",
+                  "angular gyrus",
+                  "middle frontal gyrus"
+                ],
+                "target_kept": 0.46129374337221635,
+                "cortex_kept": 0.5803244184780636
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "angular gyrus",
+                  "precuneus"
+                ],
+                "target_kept": 0.9380684278908619,
+                "cortex_kept": 0.7123779801865224
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "angular gyrus",
+                  "supraparietal lobule",
+                  "precuneus"
+                ],
+                "target_kept": 0.11242603550295859,
+                "cortex_kept": 0.2943353775810139
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "olfactory bulb",
+                  "frontal pole",
+                  "frontomarginal gyrus"
+                ],
+                "target_kept": 0.6908103214124038,
+                "cortex_kept": 0.5437819791704467
+              },
+              "Orbital area": {
+                "top3": [
+                  "olfactory bulb",
+                  "medial orbital gyrus",
+                  "paracingulate gyrus"
+                ],
+                "target_kept": 0.6469792605951308,
+                "cortex_kept": 0.40526907863700695
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.8312268853187561,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.15061315894126892,
+            "ad_cortex_p": 0.027972027972027972,
+            "ad_cortex_notebook_r": 0.15472844243049622,
+            "ad_cortex_notebook_p": 0.024975024975024976,
+            "ad_uniform_weights_r": 0.13435353338718414,
+            "ad_shuffled_mean_r": 0.13425392791628837,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "angular gyrus",
+                  "precuneus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.6054926461017831,
+                "cortex_kept": 0.38262510432920854
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "olfactory bulb",
+                  "frontal pole",
+                  "Inferior temporal gyrus"
+                ],
+                "target_kept": 0.6198347107438017,
+                "cortex_kept": 0.27902166418695795
+              },
+              "Primary motor area": {
+                "top3": [
+                  "inferior frontal gyrus, opercular part",
+                  "angular gyrus",
+                  "middle frontal gyrus"
+                ],
+                "target_kept": 0.4630611523506539,
+                "cortex_kept": 0.5822114163370469
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "angular gyrus",
+                  "precuneus"
+                ],
+                "target_kept": 0.9354699003897792,
+                "cortex_kept": 0.7112893275755706
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "angular gyrus",
+                  "supraparietal lobule",
+                  "precuneus"
+                ],
+                "target_kept": 0.11538461538461539,
+                "cortex_kept": 0.2971658743694887
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "olfactory bulb",
+                  "frontal pole",
+                  "frontomarginal gyrus"
+                ],
+                "target_kept": 0.6962426437301946,
+                "cortex_kept": 0.5475922633087782
+              },
+              "Orbital area": {
+                "top3": [
+                  "olfactory bulb",
+                  "medial orbital gyrus",
+                  "paracingulate gyrus"
+                ],
+                "target_kept": 0.648331830477908,
+                "cortex_kept": 0.4054868091591973
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.8242375115714294,
+              "Primary auditory - primary somatosensory": 0.8443973051824738,
+              "Temporal association - primary auditory": 0.9559005407034612,
+              "Secondary motor - primary motor": 0.8789453859725536,
+              "Supplemental somatosensory - primary somatosensory": 0.8143721718045482,
+              "Primary - association": 0.8610075497531882
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.7447573062922329,
+              "Frontal pole, cerebral cortex": 0.5962109675013246,
+              "Primary motor area": 0.8995620605799787,
+              "Primary somatosensory area": 0.8853042790821583,
+              "Primary auditory area": 0.7079117587068706,
+              "Anterior cingulate area": 0.8781641951098761,
+              "Orbital area": 0.7249378875463662
+            },
+            "fig4g_translated_pc2": 0.8548744994309135,
+            "fig5a_translated_ad_cortex": 0.7736760179773201
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.707487,
+            "region_r": 0.866135,
+            "voxel_r_mu": 0.707601,
+            "voxel_r_z_vs_own_mu": 0.999795
+          }
+        },
+        "paper_literal_s2": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.8180418610572815,
+              "val_acc_max": 0.8422490954399109,
+              "train_acc_last": 0.8166093230247498,
+              "val_acc_last": 0.8401015400886536,
+              "train_acc_average": "macro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.8477120195241,
+                "macro": 0.8829398798189448,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.8401015228426396,
+                "macro": 0.8637712906790815,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 150,
+            "gpu": "Tesla V100-PCIE-16GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.8970510959625244,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.1816687434911728,
+            "ad_cortex_p": 0.015984015984015984,
+            "ad_cortex_notebook_r": 0.17806591093540192,
+            "ad_cortex_notebook_p": 0.01898101898101898,
+            "ad_uniform_weights_r": 0.17621152102947235,
+            "ad_shuffled_mean_r": 0.17613524541258813,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "angular gyrus",
+                  "frontomarginal gyrus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.37797735259664195,
+                "cortex_kept": 0.3612875131545524
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "angular gyrus",
+                  "precuneus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.14600550964187328,
+                "cortex_kept": 0.3329281126392568
+              },
+              "Primary motor area": {
+                "top3": [
+                  "inferior frontal gyrus",
+                  "lateral intermediate orbital gyrus",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.39625309296571226,
+                "cortex_kept": 0.630075842798563
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "inferior occipital gyrus",
+                  "superior occipital gyrus",
+                  "occipital pole"
+                ],
+                "target_kept": 0.9224772628843655,
+                "cortex_kept": 0.671952679899844
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "angular gyrus",
+                  "lateral intermediate orbital gyrus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.10355029585798817,
+                "cortex_kept": 0.3915157673186486
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "anterior intermediate orbital gyrus",
+                  "lateral intermediate orbital gyrus",
+                  "frontomarginal gyrus"
+                ],
+                "target_kept": 0.7569035762788592,
+                "cortex_kept": 0.5955655550313895
+              },
+              "Orbital area": {
+                "top3": [
+                  "paracingulate gyrus",
+                  "inferior frontal gyrus, opercular part",
+                  "Inferior temporal gyrus"
+                ],
+                "target_kept": 0.8507664562669072,
+                "cortex_kept": 0.5420945676234713
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.8971648812294006,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.18168798089027405,
+            "ad_cortex_p": 0.015984015984015984,
+            "ad_cortex_notebook_r": 0.17803889513015747,
+            "ad_cortex_notebook_p": 0.01898101898101898,
+            "ad_uniform_weights_r": 0.17625410854816437,
+            "ad_shuffled_mean_r": 0.17617765203118324,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "angular gyrus",
+                  "frontomarginal gyrus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.3777170376155148,
+                "cortex_kept": 0.3606706100083463
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "angular gyrus",
+                  "precuneus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.15013774104683195,
+                "cortex_kept": 0.33668396414704066
+              },
+              "Primary motor area": {
+                "top3": [
+                  "inferior frontal gyrus",
+                  "lateral intermediate orbital gyrus",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.39271827500883705,
+                "cortex_kept": 0.628569873353413
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "inferior occipital gyrus",
+                  "superior occipital gyrus",
+                  "occipital pole"
+                ],
+                "target_kept": 0.9255088783022953,
+                "cortex_kept": 0.6740936967013826
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "angular gyrus",
+                  "lateral intermediate orbital gyrus",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.10650887573964497,
+                "cortex_kept": 0.39382008201183005
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "anterior intermediate orbital gyrus",
+                  "lateral intermediate orbital gyrus",
+                  "frontomarginal gyrus"
+                ],
+                "target_kept": 0.7559981892258941,
+                "cortex_kept": 0.5948579308342707
+              },
+              "Orbital area": {
+                "top3": [
+                  "paracingulate gyrus",
+                  "inferior frontal gyrus, opercular part",
+                  "Inferior temporal gyrus"
+                ],
+                "target_kept": 0.8512173128944995,
+                "cortex_kept": 0.5426388939289473
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.8721142046359843,
+              "Primary auditory - primary somatosensory": 0.7810638815477837,
+              "Temporal association - primary auditory": 0.9675163610702219,
+              "Secondary motor - primary motor": 0.9448969601621284,
+              "Supplemental somatosensory - primary somatosensory": 0.86439949435975,
+              "Primary - association": 0.9446521007405847
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.5950295274980762,
+              "Frontal pole, cerebral cortex": 0.7169747607766603,
+              "Primary motor area": 0.9152656697310803,
+              "Primary somatosensory area": 0.9163307490915998,
+              "Primary auditory area": 0.6321840018948783,
+              "Anterior cingulate area": 0.9042228796513079,
+              "Orbital area": 0.7952558780912533
+            },
+            "fig4g_translated_pc2": 0.9167913869692456,
+            "fig5a_translated_ad_cortex": 0.8552835659877828
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.728377,
+            "region_r": 0.845223,
+            "voxel_r_mu": 0.728474,
+            "voxel_r_z_vs_own_mu": 0.999842
+          }
+        },
+        "paper_literal_s3": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.8164783716201782,
+              "val_acc_max": 0.842346727848053,
+              "train_acc_last": 0.8120479583740234,
+              "val_acc_last": 0.8418586254119873,
+              "train_acc_average": "macro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.8456619890176937,
+                "macro": 0.8810849302895051,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.841858648965248,
+                "macro": 0.870329471052449,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 150,
+            "gpu": "Tesla V100-PCIE-32GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.8306660056114197,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.12074942886829376,
+            "ad_cortex_p": 0.19480519480519481,
+            "ad_cortex_notebook_r": 0.11549888551235199,
+            "ad_cortex_notebook_p": 0.1958041958041958,
+            "ad_uniform_weights_r": 0.10377336293458939,
+            "ad_shuffled_mean_r": 0.1036906323581934,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "supraparietal lobule",
+                  "precuneus"
+                ],
+                "target_kept": 0.3997136535207601,
+                "cortex_kept": 0.45151867039227783
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "frontal pole",
+                  "occipital pole",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.6212121212121212,
+                "cortex_kept": 0.24396705011430853
+              },
+              "Primary motor area": {
+                "top3": [
+                  "supramarginal gyrus",
+                  "supraparietal lobule",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.4948745139625309,
+                "cortex_kept": 0.5595130093987009
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "supramarginal gyrus",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.9510610653962754,
+                "cortex_kept": 0.6883187574844867
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "angular gyrus",
+                  "supraparietal lobule",
+                  "frontomarginal gyrus"
+                ],
+                "target_kept": 0.41124260355029585,
+                "cortex_kept": 0.5809594658344522
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "olfactory bulb"
+                ],
+                "target_kept": 0.7211407876867361,
+                "cortex_kept": 0.5786732953514534
+              },
+              "Orbital area": {
+                "top3": [
+                  "olfactory bulb",
+                  "medial orbital gyrus",
+                  "posterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.7236248872858431,
+                "cortex_kept": 0.4718583300068948
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.8306853175163269,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.12087918072938919,
+            "ad_cortex_p": 0.19480519480519481,
+            "ad_cortex_notebook_r": 0.1155506893992424,
+            "ad_cortex_notebook_p": 0.1958041958041958,
+            "ad_uniform_weights_r": 0.10388942062854767,
+            "ad_shuffled_mean_r": 0.10380555115640164,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "supraparietal lobule",
+                  "precuneus"
+                ],
+                "target_kept": 0.39711050370948847,
+                "cortex_kept": 0.44841601045106505
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "frontal pole",
+                  "occipital pole",
+                  "supraparietal lobule"
+                ],
+                "target_kept": 0.6253443526170799,
+                "cortex_kept": 0.24697898900460863
+              },
+              "Primary motor area": {
+                "top3": [
+                  "supramarginal gyrus",
+                  "supraparietal lobule",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.4909862142099682,
+                "cortex_kept": 0.5558297347316471
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "supraparietal lobule",
+                  "supramarginal gyrus",
+                  "angular gyrus"
+                ],
+                "target_kept": 0.9475963620614984,
+                "cortex_kept": 0.6859781543709402
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "angular gyrus",
+                  "supraparietal lobule",
+                  "frontomarginal gyrus"
+                ],
+                "target_kept": 0.41124260355029585,
+                "cortex_kept": 0.584062125775665
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontal pole",
+                  "frontomarginal gyrus",
+                  "olfactory bulb"
+                ],
+                "target_kept": 0.7202354006337709,
+                "cortex_kept": 0.5775846427405015
+              },
+              "Orbital area": {
+                "top3": [
+                  "olfactory bulb",
+                  "medial orbital gyrus",
+                  "posterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.7272317403065826,
+                "cortex_kept": 0.4751605762601154
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.7372937706625774,
+              "Primary auditory - primary somatosensory": 0.6462534696051504,
+              "Temporal association - primary auditory": 0.924016169550328,
+              "Secondary motor - primary motor": 0.9313413850276941,
+              "Supplemental somatosensory - primary somatosensory": 0.9166114581869083,
+              "Primary - association": 0.87773788737404
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.500842159330111,
+              "Frontal pole, cerebral cortex": 0.5252583346996706,
+              "Primary motor area": 0.9115320142817215,
+              "Primary somatosensory area": 0.8854877382171915,
+              "Primary auditory area": 0.48076253645684225,
+              "Anterior cingulate area": 0.9008789067542493,
+              "Orbital area": 0.7054387441302743
+            },
+            "fig4g_translated_pc2": 0.8558863647731024,
+            "fig5a_translated_ad_cortex": 0.8271760244003105
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.683903,
+            "region_r": 0.806642,
+            "voxel_r_mu": 0.683988,
+            "voxel_r_z_vs_own_mu": 0.999841
+          }
+        },
+        "paper_literal_s4": {
+          "training": {
+            "logged": {
+              "train_acc_max": 0.8168904781341553,
+              "val_acc_max": 0.8365872502326965,
+              "train_acc_last": 0.8147771954536438,
+              "val_acc_last": 0.8358063101768494,
+              "train_acc_average": "macro",
+              "val_acc_average": "micro"
+            },
+            "final_model_eval_mode": {
+              "train": {
+                "micro": 0.8495179987797438,
+                "macro": 0.8814342999790084,
+                "classes_present": 67
+              },
+              "val": {
+                "micro": 0.8358063256540413,
+                "macro": 0.8602110731930354,
+                "classes_present": 67
+              }
+            },
+            "epochs_run": 150,
+            "gpu": "Tesla V100-PCIE-32GB"
+          },
+          "z": {
+            "pca_pc2_r": 0.9062439799308777,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.15241090953350067,
+            "ad_cortex_p": 0.03596403596403597,
+            "ad_cortex_notebook_r": 0.16246482729911804,
+            "ad_cortex_notebook_p": 0.027972027972027972,
+            "ad_uniform_weights_r": 0.15084052085876465,
+            "ad_shuffled_mean_r": 0.15073498100042343,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.37094884810620854,
+                "cortex_kept": 0.28292266937620203
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "temporal pole",
+                  "perirhinal gyrus",
+                  "lateral nucleus"
+                ],
+                "target_kept": 0.15151515151515152,
+                "cortex_kept": 0.22959683564974417
+              },
+              "Primary motor area": {
+                "top3": [
+                  "angular gyrus",
+                  "supraparietal lobule",
+                  "supramarginal gyrus"
+                ],
+                "target_kept": 0.39236479321314954,
+                "cortex_kept": 0.5247668468991544
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "occipital pole",
+                  "superior occipital gyrus",
+                  "cuneus"
+                ],
+                "target_kept": 0.8964919878735383,
+                "cortex_kept": 0.6000471749464745
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "occipital pole",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.19822485207100593,
+                "cortex_kept": 0.3410385745908481
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontal pole",
+                  "middle frontal gyrus",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.5029425079221367,
+                "cortex_kept": 0.4992197989621512
+              },
+              "Orbital area": {
+                "top3": [
+                  "olfactory bulb",
+                  "frontal operculum",
+                  "medial orbital gyrus"
+                ],
+                "target_kept": 0.6663660955816051,
+                "cortex_kept": 0.5316979351888812
+              }
+            }
+          },
+          "mu": {
+            "pca_pc2_r": 0.9062585830688477,
+            "pca_pc2_p": 0.000999000999000999,
+            "ad_cortex_r": 0.1524595022201538,
+            "ad_cortex_p": 0.03596403596403597,
+            "ad_cortex_notebook_r": 0.16247305274009705,
+            "ad_cortex_notebook_p": 0.027972027972027972,
+            "ad_uniform_weights_r": 0.15087296068668365,
+            "ad_shuffled_mean_r": 0.15076580718159677,
+            "seeds": {
+              "Visual areas": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "frontal pole",
+                  "anterior intermediate orbital gyrus"
+                ],
+                "target_kept": 0.3784979825588963,
+                "cortex_kept": 0.28698697245708893
+              },
+              "Frontal pole, cerebral cortex": {
+                "top3": [
+                  "temporal pole",
+                  "perirhinal gyrus",
+                  "lateral nucleus"
+                ],
+                "target_kept": 0.1487603305785124,
+                "cortex_kept": 0.2304496135283231
+              },
+              "Primary motor area": {
+                "top3": [
+                  "angular gyrus",
+                  "supraparietal lobule",
+                  "supramarginal gyrus"
+                ],
+                "target_kept": 0.4019088016967126,
+                "cortex_kept": 0.5316072141379685
+              },
+              "Primary somatosensory area": {
+                "top3": [
+                  "occipital pole",
+                  "superior occipital gyrus",
+                  "cuneus"
+                ],
+                "target_kept": 0.899090515374621,
+                "cortex_kept": 0.6010451065065138
+              },
+              "Primary auditory area": {
+                "top3": [
+                  "frontomarginal gyrus",
+                  "occipital pole",
+                  "superior occipital gyrus"
+                ],
+                "target_kept": 0.21301775147928995,
+                "cortex_kept": 0.3501469681024785
+              },
+              "Anterior cingulate area": {
+                "top3": [
+                  "frontal pole",
+                  "middle frontal gyrus",
+                  "cingulate gyrus, caudal part"
+                ],
+                "target_kept": 0.5002263467632413,
+                "cortex_kept": 0.49724208005225534
+              },
+              "Orbital area": {
+                "top3": [
+                  "olfactory bulb",
+                  "frontal operculum",
+                  "medial orbital gyrus"
+                ],
+                "target_kept": 0.6740306582506763,
+                "cortex_kept": 0.5370141887723627
+              }
+            }
+          },
+          "maps_vs_shipped": {
+            "fig4d_diff_maps": {
+              "Primary somatosensory - primary motor": 0.8258539526995414,
+              "Primary auditory - primary somatosensory": 0.7599001469937298,
+              "Temporal association - primary auditory": 0.9430162623893875,
+              "Secondary motor - primary motor": 0.9243967951805363,
+              "Supplemental somatosensory - primary somatosensory": 0.8619085408314004,
+              "Primary - association": 0.9320012633394413
+            },
+            "fig3_seed_translations": {
+              "Visual areas": 0.6266291401019514,
+              "Frontal pole, cerebral cortex": 0.4011357563338844,
+              "Primary motor area": 0.8771244340874459,
+              "Primary somatosensory area": 0.9226376505994311,
+              "Primary auditory area": 0.6891640925826394,
+              "Anterior cingulate area": 0.9371824226905531,
+              "Orbital area": 0.7585059875309157
+            },
+            "fig4g_translated_pc2": 0.9299270703396815,
+            "fig5a_translated_ad_cortex": 0.8129189445570622
+          },
+          "similarity_vs_shipped": {
+            "voxel_r": 0.701279,
+            "region_r": 0.840585,
+            "voxel_r_mu": 0.701399,
+            "voxel_r_z_vs_own_mu": 0.999816
+          }
+        }
+      },
+      "criteria": {
+        "R1": {
+          "per_seed_significant": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "holds": true,
+          "abs_r": {
+            "mean": 0.8651419878005981,
+            "min": 0.8306660056114197,
+            "max": 0.9062439799308777,
+            "n": 5
+          },
+          "paper_r": 0.9,
+          "paper_r_inside_seed_range": true
+        },
+        "R2": {
+          "per_seed_positive_and_significant": [
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "holds": false,
+          "r": {
+            "mean": 0.17228141129016877,
+            "min": 0.12074942886829376,
+            "max": 0.2560568153858185,
+            "n": 5
+          },
+          "paper_r": 0.22,
+          "paper_r_inside_seed_range": true
+        },
+        "T1": {
+          "vs_shipped": {
+            "paper_literal_s0": 0.69937,
+            "paper_literal_s1": 0.707487,
+            "paper_literal_s2": 0.728377,
+            "paper_literal_s3": 0.683903,
+            "paper_literal_s4": 0.701279
+          },
+          "seed_vs_seed": {
+            "mean": 0.8163609,
+            "min": 0.791138,
+            "max": 0.834718,
+            "n": 10
+          },
+          "holds_per_seed": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "holds": false,
+          "region_level": {
+            "vs_shipped": {
+              "mean": 0.8345002000000001,
+              "min": 0.806642,
+              "max": 0.866135,
+              "n": 5
+            },
+            "seed_vs_seed": {
+              "mean": 0.9161577,
+              "min": 0.890987,
+              "max": 0.931656,
+              "n": 10
+            }
+          }
+        }
+      }
+    }
+  },
+  "T2_genes": {
+    "voxel_r_vs_shipped": 0.705322,
+    "region_r_vs_shipped": 0.820319,
+    "pca_pc2": [
+      0.9389835596084595,
+      0.000999000999000999
+    ],
+    "ad_cortex": [
+      0.05359485745429993,
+      0.3946053946053946
+    ]
+  }
+}

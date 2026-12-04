@@ -1,0 +1,26 @@
+# Arm "paper": the hyperparameters reported in the paper's Methods (Jaroszynski et al.,
+# eBioMedicine 2026, p. 5: "The best model had ..."), each written into the config key
+# that the authors' code reads. Merged on top of vendor/e3_vae_540c846/config.yaml.
+weights: true            # "per-class rescaling weights" -> LitNet_w, KL weight 0.001 (model.py:20)
+trainer:
+  max_epochs: 150        # "trained and validated ... over 150 epochs"
+model:
+  latent_dim: 50         # "a latent dimension of 50 nodes"
+  encoder_layers: [200, 200]        # "an encoder with two hidden layers and 200 nodes per layer"
+  decoder_layers: [100, 100]        # "a decoder with two hidden layers and 100 nodes per layer"
+  class_layers: [150, 150, 150]     # "a classifier with three hidden layers and 150 nodes per layer"
+  activation:
+    name: SiLU           # "a SiLU activation function"
+  norm_layer:
+    name: instance       # "instance normalisation"
+  dropout: 0.1           # "a 10% dropout"
+  loss:
+    class_weight: 1.0    # "a classifier and reconstruction weight of 1"
+    reconst_weight: 1.0
+  onecycle_lr_scheduler:
+    max_lr: 1.0e-5       # "a max learning rate of 10^-5" (inert in this code, see PROVENANCE.md)
+  optimizer:
+    name: AdamW          # "We optimised the model using AdamW"
+# Not settable through the config: the KL coefficient 0.001 is the module constant used by
+# LitNet_w (model.py:20), which matches the paper. Batch size is not reported; the config's
+# 64 is kept.

@@ -1,0 +1,14 @@
+# Training environment on IDUN. Versions copied from the local dl_mouse_human conda env
+# that ran the smoke tests (Python 3.12.15). torch is held at 2.5.1 because the authors'
+# load_from_checkpoint fails with torch >= 2.6 (weights_only default changed).
+torch==2.5.1
+lightning==2.6.6
+torchmetrics==1.9.0
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.9.1
+scipy==1.17.1
+skorch==1.4.0
+omegaconf==2.3.1
+tensorboard==2.21.0
+joblib==1.6.0

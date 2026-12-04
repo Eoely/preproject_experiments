@@ -7,8 +7,8 @@ those embeddings (the reproduction). It then asks whether the results depend on 
 model: we retrain the model ourselves from the same mouse input and an equivalent human input,
 encode both species, and rerun the same analyses on every embedding set (the test).
 
-Preproject report: Chapter 5 (`preproject/chapters/05_preliminary_work.tex`). The reproduction
-and the test share one section.
+Preproject report: Section 5.2, where the reproduction and the test share one section, and Appendix A
+for the full results and implementation details.
 
 ## Reproduction and test
 
@@ -85,6 +85,12 @@ Genes only = the gene baseline (`genes`).
 
 The scripts expect the authors' repository (`https://git.fmrib.ox.ac.uk/neuroecologylab/dl_mouse_human`)
 at `../existing_repos/dl_mouse_human`, next to this folder.
+
+The local steps run in two conda environments. `dl_mouse_human` has Python 3.12 with torch 2.5.1,
+lightning 2.6.6, omegaconf 2.3.1, neuromaps 0.0.7, nilearn 0.14.1, nibabel 5.4.2, scikit-learn 1.9.1,
+scipy 1.17.1, pandas 2.3.3, numpy 1.26.4 and matplotlib 3.11.2. `abagen013` has Python 3.10 with abagen 0.1.3,
+pandas 1.5.3, numpy 1.23.5 and nibabel 4.0.2. The IDUN training environment is pinned in
+`slurm/requirements-train.txt`.
 
 ```bash
 # 0. Human expression matrix (locally, abagen 0.1.3 env: Python 3.10, pandas 1.5)
@@ -174,14 +180,15 @@ data.ign/, runs.ign/, env/  large or rebuildable, git-ignored
 - [x] Training array, 15 runs (IDUN job 26311655): all completed on V100s, 28-56 min each, all built-in checks passed.
   Checkpoints are kept on IDUN in `/cluster/work/tristana/vae_retrain/runs.ign/`.
 - [x] Analyses and summary: `results/summary.md` (tables), `results/summary.json`, `results/similarity_agreement.json`
-- [x] Figures: `results/figures.ipynb` -> `results/figures/fig1`-`fig6` (run `scripts/export_figure_data.py` first)
+- [x] Figures: `results/figures.ipynb` -> `results/figures/fig1`-`fig7` (run `scripts/export_figure_data.py` first)
 - [x] Report: Section 5.2 of the preproject (`preproject/chapters/05_preliminary_work.tex`, label `sec:vae`) and
-  Appendix A.2.1 / A.3.1. The report uses copies of the figures in `preproject/figures/vae_*.pdf|png`;
+  Appendix A ("VAE Reproduction and Test", label `app:vae-results`; "VAE Retraining", label `app:vae`).
+  The report uses copies of the figures in `preproject/figures/vae_*.pdf|png`;
   re-copy them after re-rendering: fig7 -> vae_retrained (main text); fig2 -> vae_similarity_matrix,
   fig3 -> vae_similarity_agreement, fig4 -> vae_seed_selectivity, fig5 -> vae_training, fig6 -> vae_pc2_maps
   (appendix); fig1 -> vae_reproduction is no longer used by the report.
   The main text uses only Paper, as coded (the paper's settings as the code applies them); the other two
-  readings are summarised under "Code and paper" and shown in full in Appendix A.2.1.
+  readings are summarised under "Code and paper" and shown in full in Appendix A ("VAE Reproduction and Test").
 
 ## Outcome in one paragraph
 

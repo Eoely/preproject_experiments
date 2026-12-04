@@ -4,3 +4,4 @@ geodesics/
 logs/
 downloads/
 bin/
+.DS_Store

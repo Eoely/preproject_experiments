@@ -14,6 +14,10 @@ cd ../../cross-species-brain-data
 .venv/bin/python fetch.py macaque-yerkes19-myelin macaque-yerkes19-osf human-mars-myelin
 ```
 
+These maps are needed only for step 1 (`inputs.ipynb`). Its outputs, MSM's inputs in `msm/`, are in git, and so
+are the registered spheres in `msm/out/`. Without the survey repository you can therefore start at step 2, and
+`evaluate.ipynb` (step 3) runs without MSM.
+
 Everything else is downloaded into `downloads/` on first use, from the pinned URLs in `sphere.py`: Eichert's
 20k sphere, human myelin map, human ROIs and inflated surfaces (their eLife repository, commit `f9f8cee`), the
 32k fs_LR sphere (TemplateFlow), and the Yerkes19 sphere and Julich macaque atlas (Neuromaps-PRIME, OSF `nmxfh`).

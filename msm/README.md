@@ -1,4 +1,4 @@
-# e2: direct macaque-to-human MSM registration
+# msm: direct macaque-to-human MSM registration
 
 Registers the macaque myelin map directly to the human one with MSM, using the settings of
 [Eichert et al. 2020](https://doi.org/10.7554/eLife.53232), and scores the result on their released tract maps.
@@ -7,7 +7,7 @@ difficult to obtain using MSM", so the direct route is new. Left hemisphere firs
 
 ## Setup
 
-The venv is the repo root's (see `e1/README.md`). The maps come from the survey repository next to this one:
+The venv is the repo root's (see `fugw/README.md`). The maps come from the survey repository next to this one:
 
 ```bash
 cd ../../cross-species-brain-data

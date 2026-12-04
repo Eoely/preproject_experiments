@@ -1,5 +1,5 @@
 #!/bin/bash
-# Runs eps_rho_grid.ipynb on one IDUN GPU. From e1/:
+# Runs eps_rho_grid.ipynb on one IDUN GPU. From fugw/:
 #
 #   sbatch grid.sbatch <run-name> [papermill arguments]
 #   e.g. sbatch grid.sbatch fsaverage5_pial -p MESH fsaverage5

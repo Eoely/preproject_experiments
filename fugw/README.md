@@ -1,4 +1,4 @@
-# e1: FUGW on a shuffled copy of the same mesh
+# fugw: FUGW on a shuffled copy of the same mesh
 
 Tests of FUGW ([Thual et al. 2022](https://arxiv.org/abs/2206.09398)) on fsaverage meshes, where
 the right answer is known.
@@ -16,7 +16,7 @@ nilearn downloads the meshes into `~/nilearn_data` the first time they are used 
 
 ## Tests
 
-From `e1/`:
+From `fugw/`:
 
 ```bash
 ../.venv/bin/jupyter lab shuffled_self_test.ipynb   # fsaverage3 against a shuffled copy of itself, with plots
@@ -45,14 +45,14 @@ python -m venv .venv && source .venv/bin/activate
 pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
 pip install -r requirements.txt
 python -c "from nilearn import datasets; datasets.fetch_surf_fsaverage('fsaverage3')"  # compute nodes may be offline
-mkdir -p e1/logs
+mkdir -p fugw/logs
 ```
 
 The default torch build (CUDA 13) has no kernels for IDUN's V100s, which usually have the shortest queue, so
 torch comes from the CUDA 12.6 builds, whose newest version is 2.14.1 (the Mac has 2.15.0). `grid.sbatch` asks for
 a V100, A100, H100 or H200, and stops before doing any work if torch can't run on the GPU it got.
 
-Runs, from `e1/` and in this order (YAML needs `1.0e-5`; it reads `1e-5` as a string):
+Runs, from `fugw/` and in this order (YAML needs `1.0e-5`; it reads `1e-5` as a string):
 
 ```bash
 # 1. fsaverage3 on the GPU: compare results/fsaverage3_pial_10x400_gpu.csv with the _cpu one from the Mac

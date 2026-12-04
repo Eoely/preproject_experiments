@@ -78,7 +78,7 @@ def barycentric_resample(values, source_sphere, source_triangles, target_sphere,
     Each target vertex takes the values of the source triangle its direction passes through, weighted by its
     barycentric coordinates in that triangle. The spheres may have different radii. The triangle is searched for
     among the `candidates` nearest triangle centres; a registered sphere's stretched triangles need more than an
-    undistorted sphere's (8 missed 14 vertices of the mh_ref registration in e2).
+    undistorted sphere's (8 missed 14 vertices of the mh_ref registration here).
     """
     source, target = _unit(source_sphere), _unit(target_sphere)
     _, nearby = cKDTree(source[source_triangles].mean(1)).query(target, k=candidates)
